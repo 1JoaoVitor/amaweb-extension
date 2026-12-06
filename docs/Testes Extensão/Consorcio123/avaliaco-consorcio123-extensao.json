@@ -1,0 +1,661 @@
+[
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Sucesso",
+    "Criterio": "Título da página",
+    "Descricao": "Encontrei um título na página e ele me parece correto.",
+    "Numero de ocorrencias": 1,
+    "Valor": 1,
+    "Regra": "title_06",
+    "Referencia": "H25",
+    "CriteriosRelacionados": "2.4.2",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.13.1",
+        "title": "Título da página",
+        "type": "Requisito",
+        "reference": "direct"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<title>\n\t\t    SBE | Sistema de Bilhetagem Eletrônica Dataprom | 4.6.3\n\t\t</title>",
+          "pointer": "html > head:nth-child(1) > title:nth-child(2)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Erro",
+    "Criterio": "Idioma principal não referenciado",
+    "Descricao": "Constatei que o atributo 1 está faltando.",
+    "Numero de ocorrencias": 1,
+    "Valor": 1,
+    "Regra": "lang_03",
+    "Referencia": "H57",
+    "CriteriosRelacionados": "3.1.1",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.13.2",
+        "title": "Idioma da página",
+        "type": "Requisito",
+        "reference": "direct"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<html><head></head><body></body></html>",
+          "pointer": "html"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Sucesso",
+    "Criterio": "Botões gráficos com alt",
+    "Descricao": "Constatei que todos o botão gráfico da página faz uso do atributo alt.",
+    "Numero de ocorrencias": 1,
+    "Valor": 1,
+    "Regra": "inp_img_01a",
+    "Referencia": "H36",
+    "CriteriosRelacionados": "1.1.1,4.1.2",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.2.2",
+        "title": "Texto alternativo para imagens funcionais",
+        "type": "Requisito",
+        "reference": "direct"
+      },
+      {
+        "id": "5.8.3",
+        "title": "Propósito do botão",
+        "type": "Requisito",
+        "reference": "direct"
+      },
+      {
+        "id": "5.13.10",
+        "title": "Componentes com nome acessível",
+        "type": "Requisito",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<input type=\"image\" title=\"Entrar\" class=\"botaoSubmit\" src=\"/sbe-web/especifico/imagens/btn_login.png\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(2) > input:nth-child(1)",
+          "accessibleName": "Entrar"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Sucesso",
+    "Criterio": "Hiperligações com nome acessível não vazio",
+    "Descricao": "Verifiquei que todos os links têm nome acessível.",
+    "Numero de ocorrencias": 3,
+    "Valor": 3,
+    "Regra": "a_10",
+    "Referencia": "G91",
+    "CriteriosRelacionados": "4.1.2,2.4.4,2.4.9",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.13.10",
+        "title": "Componentes com nome acessível",
+        "type": "Requisito",
+        "reference": "direct"
+      },
+      {
+        "id": "5.7.3",
+        "title": "Propósito do link sem contexto",
+        "type": "Recomendação",
+        "reference": "complementary"
+      },
+      {
+        "id": "5.7.4",
+        "title": "Propósito do link no contexto",
+        "type": "Requisito",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<a href=\"/sbe-web/login/recuperarSenha.html\" class=\"linkInicial\" title=\"Esqueceu sua senha? Clique aqui.\">\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "Esqueceu sua senha? Clique aqui."
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/cadastrotemp/cadastrarTemp.html\" class=\"linkInicial\" title=\"Faça seu cadastro, clique aqui.\">\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(3)",
+          "accessibleName": "Faça seu cadastro, clique aqui."
+        },
+        {
+          "htmlCode": "<a href=\"http://www.dataprom.com\" target=\"_blank\" title=\"Dataprom - Produzindo tecnologia e qualidade de vida\"></a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "Dataprom - Produzindo tecnologia e qualidade de vida"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Erro",
+    "Criterio": "Controles de formulário sem um nome acessível",
+    "Descricao": "Encontrei 1 controle de formulário sem nome acessível.",
+    "Numero de ocorrencias": 1,
+    "Valor": 1,
+    "Regra": "input_02",
+    "Referencia": "H44",
+    "CriteriosRelacionados": "1.1.1,1.3.1,3.3.2,4.1.2",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.9.1",
+        "title": "Rótulo de campo",
+        "type": "Requisito",
+        "reference": "direct"
+      },
+      {
+        "id": "5.9.3",
+        "title": "Rótulo de campo associado",
+        "type": "Requisito",
+        "reference": "complementary"
+      },
+      {
+        "id": "5.13.10",
+        "title": "Componentes com nome acessível",
+        "type": "Requisito",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<input type=\"text\" name=\"nomeUsuario\" size=\"16\" maxlength=\"50\" value=\"\" id=\"nomeUsuario\" style=\"width: 135px\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > span:nth-child(2) > input:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Erro",
+    "Criterio": "Imagens sem equivalente alternativo em texto",
+    "Descricao": "Encontrei 1 imagem na página que não tem o necessário equivalente alternativo em texto.",
+    "Numero de ocorrencias": 1,
+    "Valor": 1,
+    "Regra": "img_01b",
+    "Referencia": "F65",
+    "CriteriosRelacionados": "1.1.1",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.2.1",
+        "title": "Texto alternativo para imagens de conteúdo",
+        "type": "Requisito",
+        "reference": "direct"
+      },
+      {
+        "id": "5.2.2",
+        "title": "Texto alternativo para imagens funcionais",
+        "type": "Requisito",
+        "reference": "direct"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<img src=\"/sbe-web/comum/imagens/datapromlogotransparentebranca.png\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(3) > a:nth-child(1) > img:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Sucesso",
+    "Criterio": "colorContrastOk",
+    "Descricao": "colorContrastOk",
+    "Numero de ocorrencias": 5,
+    "Valor": 5,
+    "Regra": "color_02_b",
+    "Referencia": "G145",
+    "CriteriosRelacionados": "1.4.3",
+    "Nivel de Conformidade": "AA",
+    "AbntRelacionados": [],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<label class=\"topo\">Login:</label>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > label:nth-child(1)"
+        },
+        {
+          "htmlCode": "<label>Senha:</label>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > label:nth-child(3)"
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/login/recuperarSenha.html\" class=\"linkInicial\" title=\"Esqueceu sua senha? Clique aqui.\">\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/cadastrotemp/cadastrarTemp.html\" class=\"linkInicial\" title=\"Faça seu cadastro, clique aqui.\">\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(3)"
+        },
+        {
+          "htmlCode": "<div id=\"rodape\">\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t</div>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(2)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Sucesso",
+    "Criterio": "Elementos com descendentes decorativos",
+    "Descricao": "Constatei que todos os elementos com um papel semântico que confere aos seus descendentes um papel decorativo, não têm descendentes focáveis",
+    "Numero de ocorrencias": 2,
+    "Valor": 2,
+    "Regra": "element_08",
+    "Referencia": "307n5z",
+    "CriteriosRelacionados": "4.1.2",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.13.12",
+        "title": "Semântica de componentes customizados",
+        "type": "Requisito",
+        "reference": "direct"
+      },
+      {
+        "id": "5.13.13",
+        "title": "Estados, propriedades e valores de componentes customizados",
+        "type": "Requisito",
+        "reference": "complementary"
+      },
+      {
+        "id": "5.13.11",
+        "title": "Elementos nativos",
+        "type": "Recomendação",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<input type=\"image\" title=\"Entrar\" class=\"botaoSubmit\" src=\"/sbe-web/especifico/imagens/btn_login.png\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(2) > input:nth-child(1)"
+        },
+        {
+          "htmlCode": "<img src=\"/sbe-web/comum/imagens/datapromlogotransparentebranca.png\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(3) > a:nth-child(1) > img:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Aviso",
+    "Criterio": "Combinações de cor com relação de contraste superior a 7:1 para texto normal ou 4.5:1 para texto grande",
+    "Descricao": "Verifiquei que todas as combinações de cor têm uma relação de contraste superior ao sugerido pelas WCAG, ou seja 4,5 para 1 para texto com letra grande e 7 para 1 para texto com letra normal.",
+    "Numero de ocorrencias": 5,
+    "Valor": 5,
+    "Regra": "textC_01",
+    "Referencia": "G17",
+    "CriteriosRelacionados": "1.4.6",
+    "Nivel de Conformidade": "AAA",
+    "AbntRelacionados": [
+      {
+        "id": "5.11.2",
+        "title": "Contraste para texto (aprimorado)",
+        "type": "Recomendação",
+        "reference": "direct"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<label class=\"topo\">Login:</label>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > label:nth-child(1)"
+        },
+        {
+          "htmlCode": "<label>Senha:</label>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > label:nth-child(3)"
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/login/recuperarSenha.html\" class=\"linkInicial\" title=\"Esqueceu sua senha? Clique aqui.\">\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/cadastrotemp/cadastrarTemp.html\" class=\"linkInicial\" title=\"Faça seu cadastro, clique aqui.\">\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(3)"
+        },
+        {
+          "htmlCode": "<div id=\"rodape\">\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t</div>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(2)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Aviso",
+    "Criterio": "Link que não pula para o conteúdo principal",
+    "Descricao": "Constatei que a primeira hiperligação da página não permite saltar diretamente para a área do conteúdo principal.",
+    "Numero de ocorrencias": 1,
+    "Valor": 1,
+    "Regra": "a_01b",
+    "Referencia": "G1",
+    "CriteriosRelacionados": "2.4.1",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.7.12",
+        "title": "Links para contornar blocos de conteúdo em conjunto de páginas",
+        "type": "Requisito",
+        "reference": "direct"
+      },
+      {
+        "id": "5.7.11",
+        "title": "Links para contornar blocos de conteúdo",
+        "type": "Recomendação",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<input type=\"text\" name=\"nomeUsuario\" size=\"16\" maxlength=\"50\" value=\"\" id=\"nomeUsuario\" style=\"width: 135px\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > span:nth-child(2) > input:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Erro",
+    "Criterio": "Links com o mesmo texto no conteúdo e no atributo title",
+    "Descricao": "Identifiquei 2 casos em que o atributo title do elemento link se limita a repetir o texto existente no link.",
+    "Numero de ocorrencias": 2,
+    "Valor": 2,
+    "Regra": "a_05",
+    "Referencia": "H33",
+    "CriteriosRelacionados": "2.4.4,2.4.9",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.7.9",
+        "title": "Texto complementar do link",
+        "type": "Recomendação",
+        "reference": "direct"
+      },
+      {
+        "id": "5.7.3",
+        "title": "Propósito do link sem contexto",
+        "type": "Recomendação",
+        "reference": "complementary"
+      },
+      {
+        "id": "5.7.4",
+        "title": "Propósito do link no contexto",
+        "type": "Requisito",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<a href=\"/sbe-web/login/recuperarSenha.html\" class=\"linkInicial\" title=\"Esqueceu sua senha? Clique aqui.\">\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/cadastrotemp/cadastrarTemp.html\" class=\"linkInicial\" title=\"Faça seu cadastro, clique aqui.\">\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(3)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Sucesso",
+    "Criterio": "Formulários com botão de envio",
+    "Descricao": "Constatei que todos os formulários têm um botão para submeter os dados ao servidor.",
+    "Numero de ocorrencias": 1,
+    "Valor": 1,
+    "Regra": "form_01a",
+    "Referencia": "H32",
+    "CriteriosRelacionados": "3.2.2",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.9.14",
+        "title": "Botão de submissão",
+        "type": "Recomendação",
+        "reference": "direct"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<form id=\"login\" name=\"entrar\" onsubmit=\"javascript:preencherResolucao();\" action=\"/sbe-web/login/login.html\" method=\"post\">\n\t\n\t\n\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\n\t\n</form>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Erro",
+    "Criterio": "Atributos id repetidos",
+    "Descricao": "Encontrei nesta página 2 atributos ids repetidos.",
+    "Numero de ocorrencias": 2,
+    "Valor": 2,
+    "Regra": "id_02",
+    "Referencia": "H93",
+    "CriteriosRelacionados": "4.1.1",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.13.12",
+        "title": "Semântica de componentes customizados",
+        "type": "Requisito",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<form id=\"login\" name=\"entrar\" onsubmit=\"javascript:preencherResolucao();\" action=\"/sbe-web/login/login.html\" method=\"post\">\n\t\n\t\n\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\n\t\n</form>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1)"
+        },
+        {
+          "htmlCode": "<div id=\"login\">\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t</div>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Erro",
+    "Criterio": "Elementos (x)HTML para formatar o Layout das páginas (p.e. blink e center)",
+    "Descricao": "Encontrei 1 elemento obsoleto usado para controlar a apresentação visual.",
+    "Numero de ocorrencias": 1,
+    "Valor": 1,
+    "Regra": "layout_01b",
+    "Referencia": "G115",
+    "CriteriosRelacionados": "1.3.1",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.13.12",
+        "title": "Semântica de componentes customizados",
+        "type": "Requisito",
+        "reference": "complementary"
+      },
+      {
+        "id": "5.13.11",
+        "title": "Elementos nativos",
+        "type": "Recomendação",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<center>\n\t\t\t\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n        \n\n\t\n\t\n\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\n\t\n\n\n\n\n\n\n\t\t</center>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Erro",
+    "Criterio": "Sem cabeçalhos (h1 - h6)",
+    "Descricao": "Constatei que esta página não tem cabeçalho",
+    "Numero de ocorrencias": 1,
+    "Valor": 1,
+    "Regra": "hx_01a",
+    "Referencia": "H42",
+    "CriteriosRelacionados": "1.3.1",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.3.1",
+        "title": "Semântica de cabeçalho",
+        "type": "Requisito",
+        "reference": "direct"
+      },
+      {
+        "id": "5.13.12",
+        "title": "Semântica de componentes customizados",
+        "type": "Requisito",
+        "reference": "complementary"
+      },
+      {
+        "id": "5.13.11",
+        "title": "Elementos nativos",
+        "type": "Recomendação",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": []
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Erro",
+    "Criterio": "Cabeçalho principal (H1) ausente ou duplicado",
+    "Descricao": "Identifiquei 1 cabeçalhos de nível 1. Devia haver um.",
+    "Numero de ocorrencias": 1,
+    "Valor": 1,
+    "Regra": "heading_04",
+    "Referencia": "H42",
+    "CriteriosRelacionados": "1.3.1",
+    "Nivel de Conformidade": "A",
+    "AbntRelacionados": [
+      {
+        "id": "5.3.3",
+        "title": "Cabeçalho principal",
+        "type": "Recomendação",
+        "reference": "direct"
+      },
+      {
+        "id": "5.3.1",
+        "title": "Semântica de cabeçalho",
+        "type": "Requisito",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": []
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Sucesso",
+    "Criterio": "Itens de lista utilizados dentro de listas",
+    "Descricao": "Verifiquei que todos os elementos <li> estão contidos dentro de uma lista.",
+    "Numero de ocorrencias": 3,
+    "Valor": 3,
+    "Regra": "listitem_01",
+    "Referencia": "H48",
+    "CriteriosRelacionados": "1.3.1",
+    "Nivel de Conformidade": "AA",
+    "AbntRelacionados": [
+      {
+        "id": "5.5.1",
+        "title": "Semântica de lista",
+        "type": "Requisito",
+        "reference": "direct"
+      },
+      {
+        "id": "5.5.2",
+        "title": "Uso de listas",
+        "type": "Requisito",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<li class=\"primeira\">\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t</li>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1)"
+        },
+        {
+          "htmlCode": "<li class=\"meio\">\n\t\t\t\t\t\t\n\t\t\t\t\t</li>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(2)"
+        },
+        {
+          "htmlCode": "<li class=\"ultima\">\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t</li>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3)"
+        }
+      ]
+    }
+  },
+  {
+    "Pontuação": "5.4",
+    "Tipo de erro": "Sucesso",
+    "Criterio": "Listas só com itens de lista",
+    "Descricao": "Verifiquei que todas as listas só contêm itens de lista.",
+    "Numero de ocorrencias": 1,
+    "Valor": 1,
+    "Regra": "list_02",
+    "Referencia": "H48",
+    "CriteriosRelacionados": "1.3.1",
+    "Nivel de Conformidade": "AA",
+    "AbntRelacionados": [
+      {
+        "id": "5.5.1",
+        "title": "Semântica de lista",
+        "type": "Requisito",
+        "reference": "direct"
+      },
+      {
+        "id": "5.5.2",
+        "title": "Uso de listas",
+        "type": "Requisito",
+        "reference": "complementary"
+      }
+    ],
+    "Elementos": {
+      "elementosHtml": [
+        {
+          "htmlCode": "<ul>\n\t\t\t\t\t\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t</ul>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1)"
+        }
+      ]
+    }
+  }
+]

@@ -20,13 +20,15 @@
 }
 
 .amaweb-highlight-box.error {
-     background-color: rgba(255, 77, 77, 0.1) !important;
     background-color: rgba(255, 77, 77, 0.1) !important;
+    border: 2px solid #ff4d4d !important;
+    box-sizing: border-box !important;
 }
 
 .amaweb-highlight-box.warning {
-     background-color: rgba(255, 170, 0, 0.1) !important;
     background-color: rgba(255, 170, 0, 0.1) !important;
+    border: 2px solid #ffaa00 !important;
+    box-sizing: border-box !important;
 }
 
 .amaweb-highlight-box.ativa {
@@ -205,4 +207,12 @@
     background: #d23b00;
     outline: 3px solid #ffffff;
     outline-offset: 1px;
+}
+
+.amaweb-focus-order-marker.amaweb-foco-ativo {
+    background: #d23b00 !important;
+    border-color: #ffffff !important;
+    outline: 3px solid #d23b00 !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 12px 4px rgba(210, 59, 0, 0.8) !important;
 }

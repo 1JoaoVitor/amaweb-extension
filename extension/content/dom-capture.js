@@ -1,32 +1,9 @@
 (() => {
-  function capturar(sanitizar = true) {
+  function capturar() {
     try {
       const documentClone = document.documentElement.cloneNode(true);
-      const elementosInuteis = documentClone.querySelectorAll('script, style, link[rel="stylesheet"], svg, video, iframe, canvas, noscript, [id^="amaweb-"], [class^="amaweb-"], [class*=" amaweb-"]');
-      elementosInuteis.forEach(elemento => elemento.remove());
-
-      if (sanitizar) {
-        documentClone.querySelectorAll('input').forEach(elemento => {
-          elemento.removeAttribute('value');
-          elemento.value = '';
-        });
-
-        documentClone.querySelectorAll('select').forEach(elemento => {
-          elemento.querySelectorAll('option[selected]').forEach(opcao => opcao.removeAttribute('selected'));
-          elemento.selectedIndex = -1;
-        });
-
-      }
-
-      documentClone.querySelectorAll('img, source').forEach(elemento => {
-        if (elemento.getAttribute('src')?.startsWith('data:image')) elemento.setAttribute('src', '');
-        if (elemento.getAttribute('srcset')?.includes('data:image')) elemento.setAttribute('srcset', '');
-      });
-
-      documentClone.querySelectorAll('[style]').forEach(elemento => {
-        const estilo = elemento.getAttribute('style');
-        if (estilo?.includes('data:image')) elemento.style.backgroundImage = 'none';
-      });
+      const elementosDaExtensao = documentClone.querySelectorAll('[id^="amaweb-"], [class^="amaweb-"], [class*=" amaweb-"]');
+      elementosDaExtensao.forEach(elemento => elemento.remove());
 
       const html = documentClone.outerHTML;
       console.log(`[Content Script] HTML otimizado: ${(html.length / 1024 / 1024).toFixed(2)} MB`);
@@ -42,7 +19,7 @@
 
 chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
   if (request.action === 'CAPTURE_HTML') {
-    sendResponse(globalThis.AmawebDomCapture.capturar(request.sanitizar !== false));
+    sendResponse(globalThis.AmawebDomCapture.capturar());
     return true;
   }
 });

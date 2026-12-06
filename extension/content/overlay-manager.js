@@ -14,10 +14,24 @@
     const absoluteLeft = rect.left + window.scrollX;
     const absoluteTop = rect.top + window.scrollY;
 
-    const isOffDocument = (absoluteLeft < -10 || absoluteTop < -10);
+    // Off-document: considera oculto apenas quando o elemento está
+    // INTEIRAMENTE fora da área do documento. Um canto superior-esquerdo
+    // negativo não basta: elementos com left/top negativos mas com largura
+    // suficiente para reentrar na área visível (ex.: faixas laterais a
+    // left:-48px com 154px de largura) permanecem parcialmente visíveis e
+    // NÃO devem ser tratados como ocultos.
+    const absoluteRight = absoluteLeft + rect.width;
+    const absoluteBottom = absoluteTop + rect.height;
+    const isOffDocument = (absoluteRight <= 2 || absoluteBottom <= 2);
     
-    const isClipped = (estilo.clip && estilo.clip !== 'auto' && estilo.clip !== 'none') || 
-                      (estilo.clipPath && estilo.clipPath !== 'none');
+    // Clip: detecta a técnica legada de ocultação por recorte (clip: rect(...)),
+    // usada para esconder visualmente mantendo o elemento no fluxo acessível.
+    // NÃO usamos clip-path genérico como sinal de ocultação: muitos clip-path
+    // apenas recortam/expandem para efeito visual sem esconder (ex.:
+    // inset(0px -1366px), que estende a área), o que gerava falso positivo.
+    // A técnica sr-only baseada em clip-path vem acompanhada de 1x1px e já é
+    // capturada pelo critério de dimensão.
+    const isClipped = (estilo.clip && estilo.clip !== 'auto' && estilo.clip !== 'none');
 
     const isHiddenVisually = (
       rect.width <= 2 || 

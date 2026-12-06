@@ -2,6 +2,7 @@
   let itensFocaveis = [];
   let wrapper = null;
   let atualizarAgendado = false;
+  let indiceFocadoAtual = -1;
 
   function elementoVisivel(elemento) {
     const estilo = window.getComputedStyle(elemento);
@@ -66,6 +67,62 @@
     wrapper?.remove();
     wrapper = null;
     itensFocaveis = [];
+    indiceFocadoAtual = -1;
+  }
+
+  function notificarFoco(index) {
+    try {
+      chrome.runtime.sendMessage({ action: 'FOCUS_ORDER_FOCUSED', index });
+    } catch {
+      /* painel pode estar fechado; ignorar */
+    }
+  }
+
+  function destacarMarcador(index) {
+    if (!wrapper) return;
+    wrapper.querySelectorAll('.amaweb-focus-order-marker.amaweb-foco-ativo')
+      .forEach(m => m.classList.remove('amaweb-foco-ativo'));
+    const marcadores = wrapper.querySelectorAll('.amaweb-focus-order-marker');
+    marcadores[index]?.classList.add('amaweb-foco-ativo');
+  }
+
+  function focarElemento(elemento, index) {
+    // Foco direto no documento da página. Quando o comando parte de dentro da
+    // própria página (clique no marcador sobre a página), o foco de teclado recai
+    // no elemento e o navegador desenha o indicador de foco visível REAL — que é
+    // o que o avaliador precisa inspecionar. Não aplicamos nenhum realce
+    // artificial: o marcador laranja na lateral apenas identifica o elemento atual.
+    try { window.focus(); } catch { /* ignorar */ }
+    try {
+      elemento.focus({ preventScroll: true, focusVisible: true });
+    } catch {
+      elemento.focus({ preventScroll: true });
+    }
+    elemento.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    indiceFocadoAtual = index;
+    destacarMarcador(index);
+    notificarFoco(index);
+  }
+
+  /**
+   * Move o foco para o próximo (passo=1) ou anterior (passo=-1) elemento da
+   * sequência de foco, a partir do índice atualmente focado. Usado para que o
+   * Tab a partir do painel lateral continue a navegação na página.
+   * @returns {number} índice efetivamente focado, ou -1 se não houver.
+   */
+  function moverFoco(passo) {
+    if (itensFocaveis.length === 0) return -1;
+    let proximo = indiceFocadoAtual;
+    for (let i = 0; i < itensFocaveis.length; i++) {
+      proximo += passo;
+      if (proximo < 0 || proximo >= itensFocaveis.length) return -1;
+      const elemento = itensFocaveis[proximo];
+      if (elemento && elemento.isConnected && elementoFocavel(elemento)) {
+        focarElemento(elemento, proximo);
+        return proximo;
+      }
+    }
+    return -1;
   }
 
   function renderizar() {
@@ -80,11 +137,17 @@
       marcador.className = 'amaweb-focus-order-marker';
       marcador.textContent = String(index + 1);
       marcador.title = `Focar no elemento ${index + 1}`;
+      // Mantém os marcadores fora da ordem de tabulação para não poluir o
+      // fluxo de foco real da página: ao dar Tab a partir do elemento focado,
+      // o foco segue para o próximo elemento focável do site, não para um marcador.
+      marcador.tabIndex = -1;
+      // Impede que o mousedown mova o foco para o marcador antes do clique;
+      // assim o foco acaba efetivamente no elemento-alvo da página.
+      marcador.addEventListener('mousedown', event => event.preventDefault());
       marcador.addEventListener('click', event => {
         event.preventDefault();
         event.stopPropagation();
-        elemento.focus({ preventScroll: true });
-        elemento.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        focarElemento(elemento, index);
       });
       wrapper.appendChild(marcador);
     });
@@ -116,10 +179,30 @@
         return true;
       }
 
-      elemento.focus({ preventScroll: true });
-      elemento.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      sendResponse({ status: 'ok' });
+      focarElemento(elemento, message.index);
+      sendResponse({ status: 'ok', index: message.index });
+      return true;
+    }
+
+    if (message.action === 'FOCUS_ORDER_STEP') {
+      const passo = message.direction === 'prev' ? -1 : 1;
+      const indice = moverFoco(passo);
+      sendResponse({ status: indice >= 0 ? 'ok' : 'edge', index: indice });
       return true;
     }
   });
+
+  // Quando o foco de teclado está no documento da página (clique direto no
+  // marcador), o Tab já navega naturalmente pela página. Sincronizamos o
+  // índice ao focar outro elemento manualmente para manter o destaque coerente.
+  document.addEventListener('focusin', event => {
+    if (itensFocaveis.length === 0) return;
+    const alvo = event.target;
+    const idx = itensFocaveis.indexOf(alvo);
+    if (idx >= 0 && idx !== indiceFocadoAtual) {
+      indiceFocadoAtual = idx;
+      destacarMarcador(idx);
+      notificarFoco(idx);
+    }
+  }, true);
 })();

@@ -4,10 +4,12 @@
  * Converte JSON complexo da API oficial em estrutura normalizada para UI.
  * Aplica tradução plural/singular, mapeamento de cores, decodificação de critérios WCAG.
  * 
- * Exports: adaptarJsonAmaWeb(nodes, scoreGeral, dicionarioAMA)
+ * Exports: adaptarJsonAmaWeb(nodes, scoreGeral, dicionarioAMA, resultadosTotais)
  */
 
 import testsCatalog from './tests-catalog.js';
+import testsColors from './tests-colors.js';
+import abntDictionary from '../abnt.json' with { type: 'json' };
 
 const STATUS_POR_VERDICT = {
   failed: 'failed',
@@ -18,7 +20,7 @@ const STATUS_POR_VERDICT = {
 /**
  * Deduz o nível de conformidade WCAG (A, AA ou AAA) a partir de critérios de sucesso.
  * Verifica padrões conhecidos de números de critério para determinar o nível mínimo.
- * @param {string|number} scs - String de critérios de sucesso (ex: "1.1.1", "1.2.4")
+ * @param {string|number} scs String de critérios de sucesso (ex: "1.1.1", "1.2.4")
  * @returns {string} Nível WCAG: 'A' | 'AA' | 'AAA'
  * @example descobrirNivelWCAG('1.2.5') → 'AA'
  */
@@ -53,29 +55,49 @@ function limparMarcacao(texto = '') {
 }
 
 /**
+ * Resolve as referências ABNT NBR 17225 de uma regra.
+ * Replicado de processRelatedAbnt (@amaweb/core processResult.ts).
+ * @param {string} directRefs   IDs diretos (abnt_ref), separados por vírgula
+ * @param {string} compRefs     IDs complementares (abnt_ref_comp), separados por vírgula
+ * @returns {Array} [{id, title, type, reference}]
+ */
+function resolverAbnt(directRefs = '', compRefs = '') {
+  const related = [];
+  const seen = new Set();
+
+  const add = (id, reference) => {
+    const criteria = abntDictionary[id];
+    if (!criteria || seen.has(id)) return;
+    seen.add(id);
+    related.push({ id, title: criteria.title, type: criteria.type, reference });
+  };
+
+  directRefs.split(',').map(s => s.trim()).filter(Boolean).forEach(id => add(id, 'direct'));
+  compRefs.split(',').map(s => s.trim()).filter(Boolean).forEach(id => add(id, 'complementary'));
+
+  return related;
+}
+
+/**
  * Localiza um teste no catálogo oficial a partir do nome técnico e verdict.
- * Mapeia (test name + verdict) → chave de tradução no catálogo (ex: 'img_01b').
- * @param {string} nomeDaRegra - Nome técnico do teste (ex: 'imgAltNo')
- * @param {string} verdict - Resultado do teste ('failed'|'warning'|'passed')
+ * @param {string} nomeDaRegra Nome técnico do teste (ex: 'imgAltNo')
+ * @param {string} verdict Resultado do teste ('failed'|'warning'|'passed')
  * @returns {Array|null} [chave, regraObject] ou null se não encontrado
- * @example localizarRegra('imgAltNo', 'failed') → ['img_01b', { test: 'imgAltNo', level: 'A', ... }]
  */
 function localizarRegra(nomeDaRegra, verdict) {
   const esperado = STATUS_POR_VERDICT[verdict] || verdict;
   const candidatas = Object.entries(testsCatalog).filter(([, regra]) =>
     regra.test === nomeDaRegra && regra.result === esperado
   );
-  return candidatas[0] || null;
+  if (candidatas.length > 0) return candidatas[0];
+
+  const regrasDoTeste = Object.entries(testsCatalog).filter(([, regra]) => regra.test === nomeDaRegra);
+  return regrasDoTeste.length === 1 ? regrasDoTeste[0] : null;
 }
 
 /**
  * Traduz um resultado de teste selecionando a forma singular/plural da mensagem.
  * Substitui placeholders {{value}} pela contagem de ocorrências.
- * @param {string} chave - Chave de tradução do TESTS_RESULTS (ex: 'img_01b')
- * @param {number} ocorrencias - Número de elementos afetados
- * @param {Object} dicionarioAMA - Dicionário de traduções carregado
- * @returns {string} Mensagem traduzida e formatada (ex: "Encontrei 3 imagens sem alt")
- * @example traduzirResultado('img_01b', 2, dict) → "Encontrei 2 imagens sem texto alternativo"
  */
 function traduzirResultado(chave, ocorrencias, dicionarioAMA) {
   const mensagens = dicionarioAMA?.TESTS_RESULTS?.[chave];
@@ -87,69 +109,107 @@ function traduzirResultado(chave, ocorrencias, dicionarioAMA) {
 
 /**
  * Converte resposta JSON da API AMAWeb em formato normalizado para a UI.
- * Aplica tradução, decodificação de critérios, mapeamento de cores e cálculo de níveis WCAG.
+ * Baseia a iteração primária em 'resultadosTotais' para garantir consistência estrutural com o portal.
  * 
- * @param {Object} nodes - Objeto de resultados da API (chave=teste, valor=array de resultados)
- * @param {string|number} scoreGeral - Pontuação geral de acessibilidade (0-100)
- * @param {Object} dicionarioAMA - Dicionário com { ELEMS: {...}, TESTS_RESULTS: {...}, ... }
- * @returns {Array} Array de objetos normalizados com estrutura:
- *   { Criterio, Descricao, Tipo de erro, Numero de ocorrencias, Nivel de Conformidade, ... }
- * @example
- *   const resultado = adaptarJsonAmaWeb(
- *     { imgAltNo: [{ verdict: 'failed', elements: [...] }] },
- *     '85.5',
- *     translations
- *   );
- *   // Retorna: [{ Criterio: '1.1.1 Imagens', Descricao: 'Encontrei 3 imagens...', ... }]
+ * @param {Object} nodes Objeto de resultados da API (chave=teste, valor=array de resultados)
+ * @param {string|number} scoreGeral Pontuação geral de acessibilidade (0-100)
+ * @param {Object} dicionarioAMA Dicionário com { ELEMS: {...}, TESTS_RESULTS: {...}, ... }
+ * @param {Object} resultadosTotais Resultados globais presentes em data.tot.results
+ * @returns {Array} Array de objetos normalizados com estrutura UI.
  */
-export function adaptarJsonAmaWeb(nodes, scoreGeral, dicionarioAMA) {
-  const resultados = [];
+export function adaptarJsonAmaWeb(nodes, scoreGeral, dicionarioAMA, resultadosTotais = {}) {
+  const resultadosNormalizados = [];
+  const mapNodesPorRegra = new Map();
 
-  for (const [nomeDaRegra, arrayDeResultados] of Object.entries(nodes || {})) {
-    if (!Array.isArray(arrayDeResultados)) continue;
-
-    const tituloTraduzido = dicionarioAMA?.ELEMS?.[nomeDaRegra] || nomeDaRegra;
-
-    arrayDeResultados.forEach(resultado => {
-      let status = 'manual';
-      if (resultado.verdict === 'failed') status = 'error';
-      else if (resultado.verdict === 'warning') status = 'warning';
-      else if (resultado.verdict === 'passed') status = 'success';
-
-      const regraOficial = localizarRegra(nomeDaRegra, resultado.verdict);
-      const chaveResultado = regraOficial?.[0];
-      const elementos = Array.isArray(resultado.elements) ? resultado.elements : [];
-      const ocorrencias = elementos.length || 1;
-      const descricaoTraduzida = chaveResultado
-        ? traduzirResultado(chaveResultado, ocorrencias, dicionarioAMA)
-        : '';
-
-      let descricaoLimpa = descricaoTraduzida|| "";
-
-      let tipoDeErroFormatado = "Para ver manualmente"; 
-            if (resultado.verdict === "failed") tipoDeErroFormatado = "Erro";
-            else if (resultado.verdict === "warning") tipoDeErroFormatado = "Aviso";
-            else if (resultado.verdict === "passed") tipoDeErroFormatado = "Sucesso";
-
-      resultados.push({
-        'Pontuação': scoreGeral,
-        'Tipo de erro': tipoDeErroFormatado,
-        'Criterio': limparMarcacao(dicionarioAMA?.ELEMS?.[regraOficial?.[1]?.test || nomeDaRegra] || tituloTraduzido),
-        'Descricao': descricaoLimpa.trim(),
-        'Numero de ocorrencias': ocorrencias,
-        'Valor': ocorrencias,
-        'Regra': chaveResultado || nomeDaRegra,
-        'Referencia': regraOficial?.[1]?.ref || '',
-        'CriteriosRelacionados': regraOficial?.[1]?.scs || '',
-        'Nivel de Conformidade': regraOficial?.[1]?.level?.toUpperCase() || 
-                         resultado.level?.toUpperCase() || 
-                         descobrirNivelWCAG(regraOficial?.[1]?.scs),
-        'Elementos': {
-          'elementosHtml': elementos
+  // 1. Organizar os nós HTML por chave técnica de prática
+  if (nodes) {
+    for (const [nomeDaRegra, arrayDeResultados] of Object.entries(nodes)) {
+      if (!Array.isArray(arrayDeResultados)) continue;
+      
+      arrayDeResultados.forEach(resultadoNode => {
+        const matchOficial = localizarRegra(nomeDaRegra, resultadoNode.verdict);
+        const chaveAgrupamento = matchOficial ? matchOficial[0] : `${nomeDaRegra}-${resultadoNode.verdict}`;
+        
+        if (!mapNodesPorRegra.has(chaveAgrupamento)) {
+            mapNodesPorRegra.set(chaveAgrupamento, []);
+        }
+        
+        if (Array.isArray(resultadoNode.elements)) {
+            mapNodesPorRegra.get(chaveAgrupamento).push(...resultadoNode.elements);
         }
       });
-    });
+    }
   }
 
-  return resultados;
+  // 2. Definir a base de avaliação: Prioriza o "tot.results" do Portal para não perder regras globais
+  const chavesParaAvaliar = Object.keys(resultadosTotais || {}).length > 0 
+      ? Object.keys(resultadosTotais) 
+      : Array.from(mapNodesPorRegra.keys());
+
+  // 3. Iterar sobre as práticas e formatar a saída final
+  chavesParaAvaliar.forEach(chavePratica => {
+    const regraCatalogo = testsCatalog[chavePratica];
+    const nomeTecnico = regraCatalogo ? regraCatalogo.test : chavePratica.split('-')[0];
+    
+    // Ler o veredito fornecido pelo motor estrutural
+    const vereditoDaApi = resultadosTotais[chavePratica]?.verdict || (regraCatalogo ? regraCatalogo.result : 'warning');
+    
+    // APLICAÇÃO DA LÓGICA DE NEGÓCIO — alinhada com o portal (processData.ts @amaweb/core):
+    // O portal usa testsColors[key] como fonte de verdade para a classificação visual:
+    //   'R' → Erro   (failed)
+    //   'Y' → Revisar manualmente (warning) — SEMPRE, independente do verdict da API
+    //   'G' → Aceito (passed) — segue o verdict da API
+    //
+    // Para regras 'G': o verdict da API é respeitado diretamente.
+    // Para regras 'Y': sempre warning, independente do que a API retornou.
+    // Para regras 'R': o verdict da API é respeitado (falhas reais).
+    // Fallback (regra não encontrada em testsColors): usa verdict da API.
+    const corDaRegra = testsColors[chavePratica];
+    let resultadoFinalDaRegra;
+    if (corDaRegra === 'Y') {
+        resultadoFinalDaRegra = 'warning';
+    } else {
+        resultadoFinalDaRegra = vereditoDaApi;
+    }
+
+    // Tradução do veredito final para a Interface
+    let tipoDeErroFormatado = "Para ver manualmente";
+    if (resultadoFinalDaRegra === "failed") tipoDeErroFormatado = "Erro";
+    else if (resultadoFinalDaRegra === "warning") tipoDeErroFormatado = "Aviso";
+    else if (resultadoFinalDaRegra === "passed") tipoDeErroFormatado = "Sucesso";
+
+    // Mapeamento de metadados
+    const nivelWCAG = regraCatalogo?.level?.toUpperCase() || descobrirNivelWCAG(regraCatalogo?.scs);
+    const criteriosRelacionados = regraCatalogo?.scs || '';
+    const referencia = regraCatalogo?.ref || '';
+
+    // Critérios ABNT NBR 17225
+    const abntRelacionados = resolverAbnt(regraCatalogo?.abnt_ref, regraCatalogo?.abnt_ref_comp);
+
+    // Cruzamento com os elementos do DOM
+    const elementosHtml = mapNodesPorRegra.get(chavePratica) || [];
+    const ocorrencias = Math.max(elementosHtml.length, 1); // Regras globais mantêm o valor mínimo de 1
+
+    const tituloTraduzido = limparMarcacao(dicionarioAMA?.ELEMS?.[nomeTecnico] || nomeTecnico);
+    let descricao = traduzirResultado(chavePratica, ocorrencias, dicionarioAMA) || tituloTraduzido;
+
+    resultadosNormalizados.push({
+      'Pontuação': scoreGeral,
+      'Tipo de erro': tipoDeErroFormatado,
+      'Criterio': tituloTraduzido,
+      'Descricao': descricao.trim(),
+      'Numero de ocorrencias': ocorrencias,
+      'Valor': ocorrencias,
+      'Regra': chavePratica,
+      'Referencia': referencia,
+      'CriteriosRelacionados': criteriosRelacionados,
+      'Nivel de Conformidade': nivelWCAG,
+      'AbntRelacionados': abntRelacionados,
+      'Elementos': {
+        'elementosHtml': elementosHtml
+      }
+    });
+  });
+
+  return resultadosNormalizados;
 }

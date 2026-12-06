@@ -1,0 +1,2296 @@
+{
+    "5.1.1": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Indicador de foco visível",
+        "type": "Requisito",
+        "text": "Todos os elementos focáveis possuem um indicador de foco visível.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.7",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.1.2": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Elemento em foco totalmente visível",
+        "type": "Recomendação",
+        "text": "Todos os elementos focáveis estão completamente visíveis quando recebem foco.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.11",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "2.4.12",
+                "level": "AAA"
+            }
+        ],
+        "notes": [
+            "Cumprindo o descrito nesta subseção, cumpre-se também o requisito 5.1.3, Elemento em foco parcialmente visível."
+        ]
+    },
+
+    "5.1.3": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Elemento em foco parcialmente visível",
+        "type": "Requisito",
+        "text": "Todos os elementos focáveis estão pelo menos parcialmente visíveis quando recebem foco, considerando a sobreposição por elementos de autoria do desenvolvedor.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.11",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.1.4": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Ordem de foco previsível",
+        "type": "Requisito",
+        "text": "Todos os elementos focáveis recebem foco em ordem sequencial lógica e intuitiva, consistente com a apresentação e que preserva o significado e a operabilidade.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.3",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.1.5": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Uso de foco",
+        "type": "Recomendação",
+        "text": "Todos os elementos focáveis são utilizados para interação.",
+        "wcag": [
+            {
+                "successCriterion": "2.1.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.1.3",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.1.6": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Armadilha de foco",
+        "type": "Requisito",
+        "text": "Não há componentes que bloqueiam, impedem ou interrompem a navegação por teclado.",
+        "wcag": [
+            {
+                "successCriterion": "2.1.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.1.7": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Conteúdo adicional",
+        "type": "Recomendação",
+        "text": "Não há conteúdo adicional que seja exibido somente pelo foco do teclado ou posicionamento do cursor.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.13",
+                "level": "AA"
+            }
+        ],
+        "notes": [
+            "Cumprindo o descrito nesta subseção, cumpre-se também os requisitos 5.1.8, Conteúdo adicional persistente, e 5.1.9, Conteúdo adicional dispensável."
+        ]
+    },
+
+    "5.1.8": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Conteúdo adicional persistente",
+        "type": "Requisito",
+        "text": "Todo conteúdo adicional exibido por foco do teclado ou posicionamento do cursor permanece visível até que o usuário retire o foco, posicione o cursor fora do componente ou dispense-o de outra forma, ou até que a informação transmitida pelo conteúdo deixe de ser válida.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.13",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.1.9": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Conteúdo adicional dispensável",
+        "type": "Requisito",
+        "text": "— Todo conteúdo adicional exibido por foco do teclado ou posicionamento do cursor pode ser dispensado sem a necessidade de retirar o foco ou reposicionar o cursor; ou\n— O conteúdo adicional exibido comunica um erro de entrada, ou não oculta ou substitui outro conteúdo.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.13",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.1.10": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Atalhos de teclado",
+        "type": "Recomendação",
+        "text": "Não há atalhos de teclado que utilizam uma única tecla, de forma que sempre haja a presença de uma tecla modificadora (como Ctrl ou Alt).",
+        "wcag": [
+            {
+                "successCriterion": "2.1.4",
+                "level": "A"
+            }
+        ],
+        "notes": [
+            "Cumprindo o descrito nesta subseção, cumpre-se também o requisito 5.1.11, Atalhos de teclado sem tecla modificadora."
+        ]
+    },
+
+    "5.1.11": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Atalhos de teclado sem tecla modificadora",
+        "type": "Requisito",
+        "text": "— Há um mecanismo simples para desativar ou remapear o atalho de teclado sem tecla modificadora; ou\n— O atalho só é acionado quando um componente específico está em foco.",
+        "wcag": [
+            {
+                "successCriterion": "2.1.4",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.1.12": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Acessibilidade por teclado total",
+        "type": "Recomendação",
+        "text": "Todas as funcionalidades da página são acessíveis com o teclado, sem exceção.",
+        "wcag": [
+            {
+                "successCriterion": "2.1.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.1.3",
+                "level": "AAA"
+            }
+        ],
+        "notes": [
+            "Cumprindo o descrito nesta subseção, cumpre-se também o requisito 5.1.13, Acessibilidade por teclado parcial."
+        ]
+    },
+
+    "5.1.13": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Acessibilidade por teclado parcial",
+        "type": "Requisito",
+        "text": "Todas as funcionalidades da página que não são acessíveis pelo teclado não admitem modo de operação equivalente utilizando somente o teclado (por exemplo, desenho à mão livre).",
+        "wcag": [
+            {
+                "successCriterion": "2.1.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.1.14": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Mecanismos de entrada simultâneos",
+        "type": "Recomendação",
+        "text": "— Não há funcionalidade na página que restringe o uso de algum mecanismo de entrada disponível; ou\n— A restrição do uso do mecanismo de entrada específico é essencial, necessária para garantir a segurança do conteúdo ou para respeitar as configurações do usuário.",
+        "wcag": [
+            {
+                "successCriterion": "2.5.6",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.1.15": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Comportamento de componentes customizados",
+        "type": "Recomendação",
+        "text": "Todos os componentes customizados possuem comportamento previsível.",
+        "wcag": [
+            {
+                "successCriterion": "2.1.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.1.3",
+                "level": "AAA"
+            }
+        ],
+        "notes": [
+            "Cumprindo o descrito nesta subseção, cumpre-se também o requisito 5.1.16, Instruções para componentes customizados."
+        ]
+    },
+
+    "5.1.16": {
+        "section": "5.1",
+        "sectionTitle": "Interação por teclado",
+        "title": "Instruções para componentes customizados",
+        "type": "Requisito",
+        "text": "Todos os componentes customizados que exigem interações complexas e comportamento não previsível possuem instruções para operação.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.2.1": {
+        "section": "5.2",
+        "sectionTitle": "Imagens",
+        "title": "Texto alternativo para imagens de conteúdo",
+        "type": "Requisito",
+        "text": "Todas as imagens que transmitem informação ou conteúdo relevante possuem texto alternativo que descreve essa informação ou conteúdo.",
+        "wcag": [
+            {
+                "successCriterion": "1.1.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.2.2": {
+        "section": "5.2",
+        "sectionTitle": "Imagens",
+        "title": "Texto alternativo para imagens funcionais",
+        "type": "Requisito",
+        "text": "Todas as imagens funcionais possuem texto alternativo que descreve a funcionalidade do elemento.",
+        "wcag": [
+            {
+                "successCriterion": "1.1.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.4.4",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.4.9",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.2.3": {
+        "section": "5.2",
+        "sectionTitle": "Imagens",
+        "title": "Texto alternativo para imagens decorativas",
+        "type": "Requisito",
+        "text": "Todas as imagens decorativas possuem texto alternativo vazio ou estão implementadas de outra forma, de modo que podem ser ignoradas por tecnologia assistiva.",
+        "wcag": [
+            {
+                "successCriterion": "1.1.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.2.4": {
+        "section": "5.2",
+        "sectionTitle": "Imagens",
+        "title": "Descrição para imagens complexas",
+        "type": "Requisito",
+        "text": "Todas as imagens complexas possuem texto alternativo que as identifica e têm descrição detalhada disponível na página (próximo à respectiva imagem) ou em outra página indicada.",
+        "wcag": [
+            {
+                "successCriterion": "1.1.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.2.5": {
+        "section": "5.2",
+        "sectionTitle": "Imagens",
+        "title": "Imagens de texto",
+        "type": "Requisito",
+        "text": "— Não há imagens de texto; ou\n— Todas as imagens de texto são essenciais e possuem texto alternativo com o mesmo conteúdo; ou\n— É possível customizar as imagens de texto não essenciais e elas possuem texto alternativo com o mesmo conteúdo.",
+        "wcag": [
+            {
+                "successCriterion": "1.1.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "1.4.5",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "1.4.9",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.2.6": {
+        "section": "5.2",
+        "sectionTitle": "Imagens",
+        "title": "Texto alternativo para mapas de imagens",
+        "type": "Requisito",
+        "text": "Todos os mapas de imagens possuem texto alternativo para cada área interativa.",
+        "wcag": [
+            {
+                "successCriterion": "1.1.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.3.1": {
+        "section": "5.3",
+        "sectionTitle": "Cabeçalhos",
+        "title": "Semântica de cabeçalho",
+        "type": "Requisito",
+        "text": "Todos os cabeçalhos possuem semântica determinada programaticamente.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.3.2": {
+        "section": "5.3",
+        "sectionTitle": "Cabeçalhos",
+        "title": "Uso de cabeçalhos",
+        "type": "Requisito",
+        "text": "Todos os cabeçalhos são utilizados para identificar seções de conteúdo.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.4.6",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.3.3": {
+        "section": "5.3",
+        "sectionTitle": "Cabeçalhos",
+        "title": "Cabeçalho principal",
+        "type": "Recomendação",
+        "text": "Há um, e somente um, cabeçalho de nível 1, que identifica a página.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.6",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "2.4.10",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.3.4": {
+        "section": "5.3",
+        "sectionTitle": "Cabeçalhos",
+        "title": "Seções com cabeçalhos",
+        "type": "Recomendação",
+        "text": "Todas as seções de conteúdo possuem um cabeçalho que as identifica.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.10",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.3.5": {
+        "section": "5.3",
+        "sectionTitle": "Cabeçalhos",
+        "title": "Estrutura de cabeçalhos",
+        "type": "Requisito",
+        "text": "Todos os cabeçalhos seguem uma estrutura hierárquica, lógica e semântica.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.4.6",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "2.4.10",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.4.1": {
+        "section": "5.4",
+        "sectionTitle": "Regiões",
+        "title": "Semântica de região",
+        "type": "Requisito",
+        "text": "Todas as regiões da página possuem semântica determinada programaticamente e condizente com a sua função e tipo de conteúdo.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "1.3.6",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.4.2": {
+        "section": "5.4",
+        "sectionTitle": "Regiões",
+        "title": "Uso de regiões",
+        "type": "Requisito",
+        "text": "Todas as regiões são utilizadas para organizar os conteúdos da página de acordo com o tipo de conteúdo.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "1.3.6",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.4.3": {
+        "section": "5.4",
+        "sectionTitle": "Regiões",
+        "title": "Conteúdo em regiões",
+        "type": "Recomendação",
+        "text": "Todo o conteúdo está contido em regiões.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.6",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.4.4": {
+        "section": "5.4",
+        "sectionTitle": "Regiões",
+        "title": "Regiões únicas",
+        "type": "Recomendação",
+        "text": "Não há mais do que uma região do tipo ‘header’/’banner’, ‘main’ ou ‘footer’/’contentinfo’.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "1.3.6",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.4.5": {
+        "section": "5.4",
+        "sectionTitle": "Regiões",
+        "title": "Regiões identificadas unicamente",
+        "type": "Requisito",
+        "text": "Todas as regiões do mesmo tipo possuem um nome acessível único que as identifica.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "4.1.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.5.1": {
+        "section": "5.5",
+        "sectionTitle": "Listas",
+        "title": "Semântica de lista",
+        "type": "Requisito",
+        "text": "Todas as listas possuem semântica determinada programaticamente e condizente com o tipo de relação entre os itens (ordenada, não ordenada e de definições).",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.5.2": {
+        "section": "5.5",
+        "sectionTitle": "Listas",
+        "title": "Uso de listas",
+        "type": "Requisito",
+        "text": "Todas as listas são utilizadas para agrupamento de itens de mesma natureza.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.6.1": {
+        "section": "5.6",
+        "sectionTitle": "Tabelas",
+        "title": "Semântica de tabela",
+        "type": "Requisito",
+        "text": "Todas as tabelas de dados possuem semântica determinada programaticamente.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.6.2": {
+        "section": "5.6",
+        "sectionTitle": "Tabelas",
+        "title": "Uso de Tabelas",
+        "type": "Requisito",
+        "text": "— Todas as tabelas são utilizadas para apresentar dados tabulares. Não há tabelas de leiaute; ou\n— Todas as tabelas de leiaute não possuem semântica determinada.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.6.3": {
+        "section": "5.6",
+        "sectionTitle": "Tabelas",
+        "title": "Cabeçalhos de tabela",
+        "type": "Requisito",
+        "text": "Todas as células de dados de uma tabela estão associadas com os respectivos cabeçalhos de linha e coluna de forma programaticamente determinada.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.6.4": {
+        "section": "5.6",
+        "sectionTitle": "Tabelas",
+        "title": "Título de tabela",
+        "type": "Recomendação",
+        "text": "Todas as tabelas possuem um título ou legenda que as identifica.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.6",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "2.4.10",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.6.5": {
+        "section": "5.6",
+        "sectionTitle": "Tabelas",
+        "title": "Título de tabela associado",
+        "type": "Requisito",
+        "text": "Todos os títulos ou legendas de tabela estão associados à respectiva tabela de forma programaticamente determinada.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.6.6": {
+        "section": "5.6",
+        "sectionTitle": "Tabelas",
+        "title": "Descrição para tabelas complexas",
+        "type": "Recomendação",
+        "text": "Todas as tabelas complexas possuem uma descrição da tabela em texto.",
+        "wcag": [
+            {
+                "successCriterion": "3.1.5",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.7.1": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Semântica de link",
+        "type": "Requisito",
+        "text": "Todos os links possuem semântica determinada programaticamente.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.7.2": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Uso de links",
+        "type": "Requisito",
+        "text": "Todos os links são utilizados para navegação.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.7.3": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Propósito do link sem contexto",
+        "type": "Recomendação",
+        "text": "Todos os links possuem texto, texto alternativo ou nome acessível que indica sua função ou destino.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.4",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.4.9",
+                "level": "AAA"
+            }
+        ],
+        "notes": [
+            "Cumprindo o descrito nesta subseção, cumpre-se também o requisito 5.7.4, Propósito do link no contexto."
+        ]
+    },
+
+    "5.7.4": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Propósito do link no contexto",
+        "type": "Requisito",
+        "text": "Todos os links possuem texto, texto alternativo ou nome acessível que, em conjunto com o contexto do link, informa sua função ou destino.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.4",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.7.5": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Links com identificação consistente",
+        "type": "Recomendação",
+        "text": "Não há links com texto, texto alternativo ou nome acessível iguais que levam para destinos diferentes.",
+        "wcag": [
+            {
+                "successCriterion": "3.2.4",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "2.4.9",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.7.6": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Links que abrem em uma nova guia ou janela",
+        "type": "Recomendação",
+        "text": "— Não há links que abrem em uma nova guia ou janela; ou\n— Todos os links que abrem em uma nova guia ou janela informam isso ao usuário.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.4",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.4.9",
+                "level": "AAA"
+            },
+            {
+                "successCriterion": "3.2.5",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.7.7": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Links para arquivos (não HTML)",
+        "type": "Recomendação",
+        "text": "— Todos os links para arquivos incluem no texto ou no texto alternativo a informação do formato e tamanho do arquivo; ou\n— O link para arquivo informa isso ao usuário de outra forma.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.4",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.4.9",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.7.8": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Links para sites externos",
+        "type": "Recomendação",
+        "text": "Todos os links para sites externos informam isso ao usuário.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.4",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.4.9",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.7.9": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Texto complementar do link",
+        "type": "Recomendação",
+        "text": "Não há texto complementar que repete o texto, texto alternativo ou nome acessível do link.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.4",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.7.10": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Links adjacentes",
+        "type": "Recomendação",
+        "text": "Não há links adjacentes que levam para o mesmo destino.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.4",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.7.11": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Links para contornar blocos de conteúdo",
+        "type": "Recomendação",
+        "text": "Há um ou mais links (ou outro mecanismo) que permitem contornar blocos de conteúdo na página.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.7.12": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Links para contornar blocos de conteúdo em conjunto de páginas",
+        "type": "Requisito",
+        "text": "Há um ou mais links (ou outro mecanismo) que permitem contornar blocos de conteúdo que se repetem em um conjunto de páginas.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.7.13": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Alternativas para localização",
+        "type": "Requisito",
+        "text": "— Há mais de uma forma para encontrar uma página em um conjunto de páginas; ou\n— A página é o resultado ou uma etapa de um processo.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.5",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.7.14": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Localização em conjunto de páginas",
+        "type": "Recomendação",
+        "text": "Há informação sobre a localização do usuário em relação às demais páginas ou seções do site.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.8",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.7.15": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Navegação consistente",
+        "type": "Requisito",
+        "text": "— Todos os mecanismos de navegação que se repetem em um conjunto de páginas estão na mesma ordem relativa; ou\n— A posição do mecanismo é alterada pelo usuário.",
+        "wcag": [
+            {
+                "successCriterion": "3.2.3",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.7.16": {
+        "section": "5.7",
+        "sectionTitle": "Links e navegação",
+        "title": "Ajuda consistente",
+        "type": "Requisito",
+        "text": "— Todos os mecanismos de ajuda que se repetem em um conjunto de páginas estão na mesma ordem relativa; ou\n— A posição do mecanismo é alterada pelo usuário.",
+        "wcag": [
+            {
+                "successCriterion": "3.2.6",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.8.1": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Semântica de botão",
+        "type": "Requisito",
+        "text": "Todos os botões possuem semântica determinada programaticamente.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.8.2": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Uso de botões",
+        "type": "Requisito",
+        "text": "Todos os botões são utilizados para acionar uma funcionalidade.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.8.3": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Propósito do botão",
+        "type": "Requisito",
+        "text": "Todos os botões possuem texto, texto alternativo ou nome acessível que indica sua função.",
+        "wcag": [
+            {
+                "successCriterion": "4.1.2",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.4.6",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.8.4": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Identificação consistente na página",
+        "type": "Recomendação",
+        "text": "Todos os componentes que possuem a mesma funcionalidade e se repetem na página são identificados de maneira consistente.",
+        "wcag": [
+            {
+                "successCriterion": "3.2.4",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.8.5": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Identificação consistente em conjunto de páginas",
+        "type": "Requisito",
+        "text": "Todos os componentes que possuem a mesma funcionalidade e se repetem em um conjunto de páginas são identificados de maneira consistente.",
+        "wcag": [
+            {
+                "successCriterion": "3.2.4",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.8.6": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Área de acionamento (aprimorada)",
+        "type": "Recomendação",
+        "text": "— Todos os elementos interativos têm área de acionamento de pelo menos 44 pixels CSS de altura e largura; ou\n— Existe um controle com função equivalente na mesma página, com área de acionamento de pelo menos 44 pixels CSS de altura e largura; ou\n— O elemento está em uma sentença ou bloco de texto; ou\n— O tamanho do elemento é determinado pelo agente de usuário; ou\n— O tamanho do elemento é essencial para transmitir a informação.",
+        "wcag": [
+            {
+                "successCriterion": "2.5.8",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "2.5.5",
+                "level": "AAA"
+            }
+        ],
+        "notes": [
+            "Cumprindo o descrito nesta subseção, cumpre-se também o requisito 5.8.7, Área de acionamento (mínima)."
+        ]
+    },
+
+    "5.8.7": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Área de acionamento (mínima)",
+        "type": "Requisito",
+        "text": "— Todos os elementos interativos têm área de acionamento de pelo menos 24 pixels CSS de altura e largura; ou\n— O elemento tem espaçamento em relação aos elementos de interação adjacentes, de tal modo que a soma do tamanho do elemento mais o espaçamento é de pelo menos 24 pixels CSS em todas as direções; ou\n— Existe um controle com função equivalente na mesma página com área de acionamento de pelo menos 24 pixels CSS de altura e largura; ou\n— O elemento está em uma sentença ou bloco de texto, ou seu tamanho está delimitado pela altura da linha do texto; ou\n— O tamanho do elemento é determinado pelo agente de usuário; ou\n— O tamanho do elemento é essencial ou legalmente exigido para transmitir a informação.",
+        "wcag": [
+            {
+                "successCriterion": "2.5.8",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.8.8": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Mudança de contexto previsível",
+        "type": "Recomendação",
+        "text": "— Toda mudança de contexto é iniciada apenas a pedido do usuário; ou\n— Há um mecanismo para desativar essas mudanças de contexto.",
+        "wcag": [
+            {
+                "successCriterion": "3.2.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "3.2.2",
+                "level": "A"
+            },
+            {
+                "successCriterion": "3.2.5",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.8.9": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Mudança de contexto previsível no foco",
+        "type": "Requisito",
+        "text": "Não há componentes acionados somente pelo foco do teclado ou posicionamento do cursor, que provocam uma mudança de contexto.",
+        "wcag": [
+            {
+                "successCriterion": "3.2.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.8.10": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Mudança de contexto previsível na entrada",
+        "type": "Requisito",
+        "text": "— Não há componentes que provocam mudança de contexto enquanto o usuário insere ou seleciona informações; ou\n— O usuário é avisado sobre esse comportamento antes de utilizar o componente.",
+        "wcag": [
+            {
+                "successCriterion": "3.2.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.8.11": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Acionamento por ponteiro único",
+        "type": "Requisito",
+        "text": "— Não há funcionalidade operada por ponteiro único que é acionada pelo pressionamento do ponteiro (down-event); ou\n— O acionamento completo da funcionalidade só é finalizado ao soltar o ponteiro (up-event), e existe um mecanismo para interromper o acionamento antes da finalização ou para desfazer o acionamento após a finalização; ou\n— Soltar o ponteiro reverte o acionamento ocasionado pelo pressionamento do ponteiro; ou\n— O acionamento completo da funcionalidade pelo pressionamento do ponteiro é essencial.",
+        "wcag": [
+            {
+                "successCriterion": "2.5.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.8.12": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Operação por gestos de ponteiro",
+        "type": "Requisito",
+        "text": "— Toda funcionalidade operada por gestos multiponto ou baseados em caminhos pode ser operada também por um ponteiro único, sem um gesto baseado em caminho; ou\n— O gesto multiponto ou baseado em caminho é essencial; ou\n— A funcionalidade é determinada pelo agente usuário, e não modificada pelo desenvolvedor.",
+        "wcag": [
+            {
+                "successCriterion": "2.5.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.8.13": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Operação por movimento de arrastar",
+        "type": "Requisito",
+        "text": "— Toda funcionalidade operada por movimento de arrastar pode ser operada também por um ponteiro único sem movimento de arrastar; ou\n— O movimento de arrastar é essencial; ou\n— A funcionalidade é determinada pelo agente usuário, e não modificada pelo desenvolvedor.",
+        "wcag": [
+            {
+                "successCriterion": "2.5.7",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.8.14": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Operação por movimento",
+        "type": "Requisito",
+        "text": "— Toda funcionalidade operada por movimento pode ser operada também por componentes que não exigem esse modo de operação, e a resposta aos movimentos pode ser desabilitada para evitar acionamento acidental; ou\n— Existe um mecanismo para operar o controle de movimento de outra forma; ou\n— O movimento é essencial para a funcionalidade, e desabilitá-lo invalidaria a atividade.",
+        "wcag": [
+            {
+                "successCriterion": "2.5.4",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.8.15": {
+        "section": "5.8",
+        "sectionTitle": "Botões e controles",
+        "title": "Controles com retorno",
+        "type": "Recomendação",
+        "text": "Todos os controles têm um retorno (feedback) perceptível ao usuário quando são acionados.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.3",
+                "level": "A"
+            },
+            {
+                "successCriterion": "4.1.3",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.9.1": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Rótulo de campo",
+        "type": "Requisito",
+        "text": "— Todos os campos de formulário possuem um rótulo que os identifica; ou\n— O campo de formulário possui propósito visualmente evidente e um nome acessível que o identifica.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.2",
+                "level": "A"
+            },
+            {
+                "successCriterion": "4.1.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.9.2": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Rótulo de campo previsível",
+        "type": "Requisito",
+        "text": "Todos os rótulos estão posicionados de maneira previsível em relação aos respectivos campos de formulário.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.2",
+                "level": "A"
+            },
+            {
+                "successCriterion": "3.3.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.9.3": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Rótulo de campo associado",
+        "type": "Requisito",
+        "text": "Todos os rótulos estão associados aos respectivos campos de formulário de forma programaticamente determinada.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.9.4": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Rótulo de campo descritivo",
+        "type": "Requisito",
+        "text": "— Todos os rótulos identificam o propósito do respectivo campo de formulário; ou\n— O rótulo, em conjunto com o agrupamento do campo, identifica o propósito do respectivo campo de formulário.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.6",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.9.5": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Textos de ajuda previsíveis",
+        "type": "Requisito",
+        "text": "Todos os textos de ajuda estão posicionados de maneira previsível em relação aos campos do formulário.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.9.6": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Campos relacionados",
+        "type": "Requisito",
+        "text": "Todos os campos de entrada relacionados possuem agrupamento determinado programaticamente.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.9.7": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Campos obrigatórios",
+        "type": "Requisito",
+        "text": "Todos os campos obrigatórios estão devidamente identificados, de forma que todos possam perceber.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.9.8": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Tipo de dado determinado",
+        "type": "Requisito",
+        "text": "Todos os campos de entrada têm seu tipo de dado determinado programaticamente.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.5",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.9.9": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Mensagem de erro descritiva",
+        "type": "Requisito",
+        "text": "Todas as mensagens de erro descrevem em texto qual é o erro e identificam qual é o campo com erro.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.9.10": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Sugestão de correção",
+        "type": "Requisito",
+        "text": "— Todas as mensagens de erro fornecem sugestões de correção de entrada de dados, quando conhecidas; ou\n— A sugestão de correção coloca em risco a segurança ou o propósito do conteúdo.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.3",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.9.11": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Prevenção de erro",
+        "type": "Recomendação",
+        "text": "Todos os formulários permitem uma forma de reverter, verificar ou confirmar os dados.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.4",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "3.3.6",
+                "level": "AAA"
+            }
+        ],
+        "notes": [
+            "Cumprindo o descrito nesta subseção, cumpre-se também o requisito 5.9.12, Prevenção de erro para formulários críticos."
+        ]
+    },
+
+    "5.9.12": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Prevenção de erro para formulários críticos",
+        "type": "Requisito",
+        "text": "Todos os formulários críticos permitem uma forma de reverter, verificar ou confirmar os dados.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.4",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.9.13": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Ajuda contextual",
+        "type": "Recomendação",
+        "text": "Há ajuda contextual, como instruções e dicas relevantes, que auxilia o usuário a preencher e enviar os formulários.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.5",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.9.14": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Botão de submissão",
+        "type": "Recomendação",
+        "text": "Todos os formulários possuem um botão para a submissão dos dados.",
+        "wcag": [
+            {
+                "successCriterion": "3.2.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.9.15": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Reentrada de dados",
+        "type": "Requisito",
+        "text": "— Todos os campos de entrada que exigem dados previamente inseridos são preenchidos automaticamente ou estão disponíveis para seleção; ou\n— A reentrada de dados é essencial; ou\n— A informação inserida é necessária por segurança; ou\n— A informação previamente inserida não é mais válida.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.7",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.9.16": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Validação sensorial ou por movimento",
+        "type": "Requisito",
+        "text": "Todo método de validação que exige uma percepção ou capacidade motora específica possui uma alternativa que não possui a mesma exigência.",
+        "wcag": [
+            {
+                "successCriterion": "1.1.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.5.4",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.5.6",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.9.17": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Autenticação acessível (aprimorado)",
+        "type": "Recomendação",
+        "text": "— Não há testes de função cognitiva em processos de autenticação; ou\n— Há um método de autenticação alternativo sem teste de função cognitiva; ou\n— Há um mecanismo para auxiliar o usuário a completar o teste de função cognitiva.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.8",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "3.3.9",
+                "level": "AAA"
+            }
+        ],
+        "notes": [
+            "Cumprindo o descrito nesta subseção, cumpre-se também o requisito 5.9.18, Autenticação acessível (mínima)."
+        ]
+    },
+
+    "5.9.18": {
+        "section": "5.9",
+        "sectionTitle": "Formulários e entrada de dados",
+        "title": "Autenticação acessível (mínima)",
+        "type": "Requisito",
+        "text": "— Não há testes de função cognitiva em processos de autenticação; ou\n— Há um método de autenticação alternativo sem teste de função cognitiva; ou\n— Há um mecanismo para auxiliar o usuário a completar o teste de função cognitiva; ou\n— O teste é um método de reconhecimento de objetos; ou\n— O teste serve para identificar um conteúdo não textual fornecido pelo usuário.",
+        "wcag": [
+            {
+                "successCriterion": "3.3.8",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.10.1": {
+        "section": "5.10",
+        "sectionTitle": "Apresentação",
+        "title": "Características sensoriais",
+        "type": "Requisito",
+        "text": "Não há instruções para compreender e utilizar o conteúdo que dependem somente das características sensoriais dos componentes, como forma, cor, tamanho, localização visual, orientação e som.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.3",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.10.2": {
+        "section": "5.10",
+        "sectionTitle": "Apresentação",
+        "title": "Ordem de apresentação",
+        "type": "Requisito",
+        "text": "A apresentação dos elementos conforme aparecem na tela é tal que preserva o significado e a operabilidade.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.10.3": {
+        "section": "5.10",
+        "sectionTitle": "Apresentação",
+        "title": "Orientação de exibição",
+        "type": "Requisito",
+        "text": "— O conteúdo não restringe sua visualização e operação a uma única orientação de exibição, como de retrato ou paisagem; ou\n— A orientação específica de exibição é essencial.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.4",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.10.4": {
+        "section": "5.10",
+        "sectionTitle": "Apresentação",
+        "title": "Design responsivo",
+        "type": "Requisito",
+        "text": "— Não há perda de informação ou funcionalidade, nem barra de rolagem em duas dimensões para conteúdo de rolagem horizontal apresentado com altura equivalente a 256 pixels CSS; ou\n— Não há perda de informação ou funcionalidade, nem barra de rolagem em duas dimensões para conteúdo de rolagem vertical apresentado com largura equivalente a 320 pixels CSS; ou\n— O conteúdo exige leiaute bidimensional para uso ou significado (por exemplo, mapas, diagramas, vídeos, jogos, apresentações, tabelas de dados e interfaces).",
+        "wcag": [
+            {
+                "successCriterion": "1.4.10",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.10.5": {
+        "section": "5.10",
+        "sectionTitle": "Apresentação",
+        "title": "Área do indicador de foco visível",
+        "type": "Recomendação",
+        "text": "O indicador de foco visível dos elementos focáveis tem área pelo menos equivalente ao perímetro do elemento com 2 pixels CSS de espessura.",
+        "wcag": [
+            {
+                "successCriterion": "2.4.13",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.11.1": {
+        "section": "5.11",
+        "sectionTitle": "Uso de cores",
+        "title": "Uso de cores",
+        "type": "Requisito",
+        "text": "Não há elementos que fazem uso somente de cores para transmitir informações, indicar uma ação, pedir uma resposta ou distinguir um elemento visual.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.11.2": {
+        "section": "5.11",
+        "sectionTitle": "Uso de cores",
+        "title": "Contraste para texto (aprimorado)",
+        "type": "Recomendação",
+        "text": "— Todo conteúdo de texto, incluindo imagens de texto, tem relação de contraste de pelo menos 7:1 com o fundo; ou\n— O conteúdo de texto está em tamanho grande e tem relação de contraste de pelo menos 4,5:1 com o fundo; ou\n— O texto faz parte de um logotipo ou está em plano secundário.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.3",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "1.4.6",
+                "level": "AAA"
+            }
+        ],
+        "notes": [
+            "Cumprindo o descrito nesta subseção, cumpre-se também o requisito 5.11.3, Contraste para texto (mínimo)."
+        ]
+    },
+
+    "5.11.3": {
+        "section": "5.11",
+        "sectionTitle": "Uso de cores",
+        "title": "Contraste para texto (mínimo)",
+        "type": "Requisito",
+        "text": "— Todo conteúdo de texto, incluindo imagens de texto, tem relação de contraste de pelo menos 4,5:1 com o fundo; ou\n— O conteúdo de texto está em tamanho grande e tem relação de contraste de pelo menos 3:1 com o fundo; ou\n— O texto faz parte de um logotipo ou está em plano secundário.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.3",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.11.4": {
+        "section": "5.11",
+        "sectionTitle": "Uso de cores",
+        "title": "Contraste para componentes",
+        "type": "Requisito",
+        "text": "— Todos os componentes de interface têm relação de contraste de pelo menos 3:1 com o fundo e entre seus estados; ou\n— O componente está em estado inativo.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.11",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.11.5": {
+        "section": "5.11",
+        "sectionTitle": "Uso de cores",
+        "title": "Contraste para objetos gráficos",
+        "type": "Requisito",
+        "text": "— Todas as partes de objetos gráficos necessárias para compreender o conteúdo têm relação de contraste de pelo menos 3:1 com o fundo e entre si; ou\n— A apresentação específica dos objetos gráficos é essencial para a informação transmitida.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.11",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.11.6": {
+        "section": "5.11",
+        "sectionTitle": "Uso de cores",
+        "title": "Contraste para indicador de foco visível",
+        "type": "Requisito",
+        "text": "O indicador de foco visível dos elementos focáveis tem relação de contraste de pelo menos 3:1 com o fundo e entre os estados em foco e sem foco.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.11",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "2.4.13",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.12.1": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Espaçamento entre as linhas",
+        "type": "Requisito",
+        "text": "— Todos os blocos de texto têm espaçamento entre as linhas (entrelinhas) de pelo menos 1,5 vez o tamanho da fonte; ou\n— Existe um mecanismo para configurar o espaçamento e não há perda de conteúdo ou funcionalidade quando o critério acima é cumprido.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.12",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "1.4.8",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.12.2": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Espaçamento entre os parágrafos",
+        "type": "Requisito",
+        "text": "— Todos os parágrafos têm espaçamento entre si de pelo menos 2 vezes o tamanho da fonte; ou\n— Existe um mecanismo para configurar o espaçamento e não há perda de conteúdo ou funcionalidade quando o critério acima é cumprido.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.12",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "1.4.8",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.12.3": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Espaçamento entre as letras",
+        "type": "Requisito",
+        "text": "— Todos os blocos de texto têm espaçamento entre as letras (rastreamento) de pelo menos 0,12 vez o tamanho da fonte; ou\n— Existe um mecanismo para configurar o espaçamento e não há perda de conteúdo ou funcionalidade quando o critério acima é cumprido.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.12",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.12.4": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Espaçamento entre as palavras",
+        "type": "Requisito",
+        "text": "— Todos os blocos de texto têm espaçamento entre as palavras de pelo menos 0,16 vez o tamanho da fonte; ou\n— Existe um mecanismo para configurar o espaçamento e não há perda de conteúdo ou funcionalidade quando o critério acima é cumprido.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.12",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.12.5": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Alinhamento de blocos de texto",
+        "type": "Recomendação",
+        "text": "— Todos os blocos de texto estão alinhados à esquerda para idiomas que são lidos da esquerda para a direita; e\n— Todos os blocos de texto estão alinhados à direita para idiomas que são lidos da direita para a esquerda; ou\n— O alinhamento é essencial para a compreensão do conteúdo.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.8",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.12.6": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Largura de blocos de texto",
+        "type": "Requisito",
+        "text": "— A largura dos blocos de texto não ultrapassa 80 caracteres (40 caracteres, se o idioma for chinês, japonês ou coreano); ou\n— Existe um mecanismo para configurar a largura dos blocos de texto e alcançar esse resultado.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.10",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "1.4.8",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.12.7": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Texto redimensionado",
+        "type": "Requisito",
+        "text": "Não há perda de conteúdo ou funcionalidade quando o texto é redimensionado sem o uso de recursos de tecnologia assistiva em até 200 %, de modo que o usuário não precisa rolar horizontalmente para ler uma linha de texto em uma janela de tela inteira.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.4",
+                "level": "AA"
+            },
+            {
+                "successCriterion": "1.4.8",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.12.8": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Semântica de texto especial",
+        "type": "Requisito",
+        "text": "Todos os trechos de texto de ênfase, citação, abreviação ou outro tipo de texto especial possuem semântica determinada programaticamente.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.12.9": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Uso de texto especial",
+        "type": "Requisito",
+        "text": "Todos os trechos de texto de ênfase, citação, abreviação ou texto especial são utilizados para transmitir esses propósitos.",
+        "wcag": [
+            {
+                "successCriterion": "1.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.12.10": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Definições de significado",
+        "type": "Recomendação",
+        "text": "Há um mecanismo para identificar definições específicas de palavras ou frases usadas de forma incomum ou restrita, incluindo expressões idiomáticas e jargões.",
+        "wcag": [
+            {
+                "successCriterion": "3.1.3",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.12.11": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Siglas e abreviaturas",
+        "type": "Recomendação",
+        "text": "Há um mecanismo para identificar a forma expandida ou o significado das siglas e abreviaturas.",
+        "wcag": [
+            {
+                "successCriterion": "3.1.4",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.12.12": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Nível de linguagem",
+        "type": "Recomendação",
+        "text": "— Todo conteúdo de texto utiliza linguagem simples e clara; ou\n— Existe conteúdo suplementar ou uma versão alternativa simplificada para linguagem especializada ou recursos linguísticos complexos.",
+        "wcag": [
+            {
+                "successCriterion": "3.1.5",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.12.13": {
+        "section": "5.12",
+        "sectionTitle": "Conteúdo textual",
+        "title": "Pronúncia identificada",
+        "type": "Recomendação",
+        "text": "Há um mecanismo para identificar a pronúncia específica de palavras cujo significado no contexto é ambíguo sem se conhecer a pronúncia.",
+        "wcag": [
+            {
+                "successCriterion": "3.1.6",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.13.1": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Título da página",
+        "type": "Requisito",
+        "text": "A página possui um título único em relação às demais páginas do site, que a identifica.",
+        "wcag": [
+        {
+            "successCriterion": "2.4.2",
+            "level": "A"
+        }
+        ]
+    },
+
+    "5.13.2": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Idioma da página",
+        "type": "Requisito",
+        "text": "A página tem seu idioma declarado de forma programaticamente determinada.",
+        "wcag": [
+        {
+            "successCriterion": "3.1.1",
+            "level": "A"
+        }
+        ]
+    },
+
+    "5.13.3": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Idioma das partes da página",
+        "type": "Requisito",
+        "text": "— Todas as partes da página que possuem idioma diferente do principal têm seu idioma declarado de forma programaticamente determinada; ou\n— O texto é um nome próprio, um termo técnico, uma palavra em um idioma indeterminado, ou uma palavra ou frase estrangeira que se tornou parte do vernáculo do texto que a envolve.",
+        "wcag": [
+        {
+            "successCriterion": "3.1.2",
+            "level": "AA"
+        }
+        ]
+    },
+
+    "5.13.4": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Título do frame",
+        "type": "Requisito",
+        "text": "Todo frame ou iframe possui um título único, que o identifica.",
+        "wcag": [
+        {
+            "successCriterion": "1.3.1",
+            "level": "A"
+        },
+        {
+            "successCriterion": "4.1.2",
+            "level": "A"
+        }
+        ]
+    },
+
+    "5.13.5": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Zoom não bloqueado",
+        "type": "Requisito",
+        "text": "A página não bloqueia o recurso de zoom do agente de usuário.",
+        "wcag": [
+        {
+            "successCriterion": "1.4.4",
+            "level": "AA"
+        },
+        {
+            "successCriterion": "1.4.10",
+            "level": "AA"
+        }
+        ]
+    },
+
+    "5.13.6": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Ordem de leitura",
+        "type": "Requisito",
+        "text": "A ordem dos elementos conforme aparecem no código é lógica e intuitiva, de modo que preserva o significado e a operabilidade.",
+        "wcag": [
+        {
+            "successCriterion": "1.3.2",
+            "level": "A"
+        }
+        ]
+    },
+
+    "5.13.7": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Texto visível no nome acessível",
+        "type": "Requisito",
+        "text": "— Todos os componentes possuem nome acessível igual ao texto visível do componente ou do seu rótulo; ou\n— O nome acessível contém o texto visível, preferencialmente no início.",
+        "wcag": [
+        {
+            "successCriterion": "2.5.3",
+            "level": "A"
+        }
+        ]
+    },
+
+    "5.13.8": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Mensagens de status",
+        "type": "Requisito",
+        "text": "Todas as mensagens de status são determinadas programaticamente, de modo que não seja necessário que os usuários de tecnologia assistiva tenham que dar foco no elemento.",
+        "wcag": [
+        {
+            "successCriterion": "4.1.3",
+            "level": "AA"
+        }
+        ]
+    },
+
+    "5.13.9": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Propósito identificável",
+        "type": "Recomendação",
+        "text": "A finalidade dos componentes da interface do usuário, ícones e regiões pode ser determinada programaticamente.",
+        "wcag": [
+        {
+            "successCriterion": "1.3.6",
+            "level": "AAA"
+        }
+        ]
+    },
+
+    "5.13.10": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Componentes com nome acessível",
+        "type": "Requisito",
+        "text": "Todos os componentes que requerem identificação por nome possuem um nome acessível.",
+        "wcag": [
+        {
+            "successCriterion": "4.1.2",
+            "level": "A"
+        }
+        ]
+    },
+
+    "5.13.11": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Elementos nativos",
+        "type": "Recomendação",
+        "text": "Todos os componentes da página utilizam elementos nativos.",
+        "wcag": [
+        {
+            "successCriterion": "1.3.1",
+            "level": "A"
+        }
+        ],
+        "notes": [
+        "Cumprindo o descrito nesta subseção, cumpre-se também os requisitos 5.13.12, Semântica de componentes customizados, e 5.13.13, Estados, propriedades e valores de componentes customizados."
+        ]
+    },
+
+    "5.13.12": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Semântica de componentes customizados",
+        "type": "Requisito",
+        "text": "Todos os componentes customizados possuem semântica, incluindo função, estados, propriedades e valores, determinada programaticamente, incluindo as alterações desses itens.",
+        "wcag": [
+        {
+            "successCriterion": "1.3.1",
+            "level": "A"
+        },
+        {
+            "successCriterion": "4.1.2",
+            "level": "A"
+        }
+        ]
+    },
+
+    "5.13.13": {
+        "section": "5.13",
+        "sectionTitle": "Codificação e marcação semântica",
+        "title": "Estados, propriedades e valores de componentes customizados",
+        "type": "Requisito",
+        "text": "Todos os componentes de interface de usuário, cujos estados, propriedades e valores possam ser definidos pelo usuário, permitem que esses atributos sejam definidos programaticamente.",
+        "wcag": [
+        {
+            "successCriterion": "4.1.2",
+            "level": "A"
+        }
+        ]
+    },
+
+    "5.14.1": {
+        "section": "5.14",
+        "sectionTitle": "Áudio e vídeo",
+        "title": "Alternativa em texto para áudio",
+        "type": "Requisito",
+        "text": "— Todo áudio pré-gravado tem uma alternativa em texto que transcreve todo o seu conteúdo; ou\n— O áudio é uma alternativa para um vídeo sem áudio ou texto equivalente e está claramente identificado como tal.",
+        "wcag": [
+        {
+            "successCriterion": "1.2.1",
+            "level": "A"
+        }
+        ]
+    },
+
+    "5.14.2": {
+        "section": "5.14",
+        "sectionTitle": "Áudio e vídeo",
+        "title": "Legendas descritivas para vídeo",
+        "type": "Requisito",
+        "text": "— Todo vídeo com áudio pré-gravado tem legendas descritivas disponíveis e equivalentes ao conteúdo do áudio; ou\n— O vídeo é uma alternativa para um texto equivalente e está claramente identificado como tal.",
+        "wcag": [
+        {
+            "successCriterion": "1.2.2",
+            "level": "A"
+        }
+        ]
+    },
+
+    "5.14.3": {
+        "section": "5.14",
+        "sectionTitle": "Áudio e vídeo",
+        "title": "Transcrição para vídeo",
+        "type": "Recomendação",
+        "text": "Todo conteúdo em vídeo pré-gravado tem uma alternativa em texto que transcreve todo o seu conteúdo, visual e sonoro.",
+        "wcag": [
+        {
+            "successCriterion": "1.2.1",
+            "level": "A"
+        },
+        {
+            "successCriterion": "1.2.3",
+            "level": "A"
+        },
+        {
+            "successCriterion": "1.2.8",
+            "level": "AAA"
+        }
+        ]
+    },
+
+    "5.14.4": {
+        "section": "5.14",
+        "sectionTitle": "Áudio e vídeo",
+        "title": "Audiodescrição para vídeo",
+        "type": "Requisito",
+        "text": "— Todos os vídeos pré-gravados têm audiodescrição para todo o conteúdo visual; ou\n— O áudio original é suficiente para a compreensão do conteúdo do vídeo sem o uso da visão.",
+        "wcag": [
+        {
+            "successCriterion": "1.2.1",
+            "level": "A"
+        },
+        {
+            "successCriterion": "1.2.3",
+            "level": "A"
+        },
+        {
+            "successCriterion": "1.2.5",
+            "level": "AA"
+        }
+        ]
+    },
+
+    "5.14.5": {
+        "section": "5.14",
+        "sectionTitle": "Áudio e vídeo",
+        "title": "Audiodescrição estendida para vídeo",
+        "type": "Recomendação",
+        "text": "Todo conteúdo em vídeo pré-gravado, cujas pausas não sejam suficientes para audiodescrição, tem uma versão com audiodescrição estendida para todo o vídeo.",
+        "wcag": [
+        {
+            "successCriterion": "1.2.3",
+            "level": "A"
+        },
+        {
+            "successCriterion": "1.2.5",
+            "level": "AA"
+        },
+        {
+            "successCriterion": "1.2.7",
+            "level": "AAA"
+        }
+        ]
+    },
+
+    "5.14.6": {
+        "section": "5.14",
+        "sectionTitle": "Áudio e vídeo",
+        "title": "Janela de Libras para conteúdo em áudio",
+        "type": "Recomendação",
+        "text": "Janela de Libras está disponível em todo o conteúdo de áudio pré-gravado em mídia sincronizada.",
+        "wcag": [
+        {
+            "successCriterion": "1.2.6",
+            "level": "AAA"
+        }
+        ]
+    },
+
+    "5.14.7": {
+        "section": "5.14",
+        "sectionTitle": "Áudio e vídeo",
+        "title": "Controle de áudio",
+        "type": "Requisito",
+        "text": "Não há áudio que toque automaticamente e dure mais que 3 s; ou Existe um mecanismo para pausar, parar, silenciar ou ajustar o seu volume sem afetar o volume geral do sistema.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.14.8": {
+        "section": "5.14",
+        "sectionTitle": "Áudio e vídeo",
+        "title": "Áudio sem ruído",
+        "type": "Recomendação",
+        "text": "Não há conteúdo em áudio que possua sons de fundo; ou Não há conteúdo em áudio focado principalmente na fala ou no discurso, com a presença de sons de fundo que possam distrair ou interferir na compreensão do conteúdo; ou O áudio é uma vocalização com intenção de expressão musical ou parte de um CAPTCHA; ou Há um mecanismo para desligar os sons de fundo; ou Os sons de fundo têm volume que não interferem no som principal.",
+        "wcag": [
+            {
+                "successCriterion": "1.4.7",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.14.9": {
+        "section": "5.14",
+        "sectionTitle": "Áudio e vídeo",
+        "title": "Legendas para áudio e vídeo ao vivo",
+        "type": "Requisito",
+        "text": "Todo conteúdo em áudio ou áudio e vídeo ao vivo tem legendas disponíveis.",
+        "wcag": [
+            {
+                "successCriterion": "1.2.4",
+                "level": "AA"
+            }
+        ]
+    },
+
+    "5.14.10": {
+        "section": "5.14",
+        "sectionTitle": "Áudio e vídeo",
+        "title": "Transcrição para áudio ao vivo",
+        "type": "Recomendação",
+        "text": "Existe uma transcrição para todo o conteúdo em áudio ao vivo.",
+        "wcag": [
+            {
+                "successCriterion": "1.2.9",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.15.1": {
+        "section": "5.15",
+        "sectionTitle": "Animação",
+        "title": "Controle de animação",
+        "type": "Requisito",
+        "text": "Não há animação que inicie automaticamente, dure mais que 5 s e seja apresentada em paralelo com outro conteúdo; ou Existe um mecanismo para pausar, parar ou ocultar a animação; ou A animação é essencial para a atividade.",
+        "wcag": [
+            {
+                "successCriterion": "2.2.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.15.2": {
+        "section": "5.15",
+        "sectionTitle": "Animação",
+        "title": "Animações acionadas por interação",
+        "type": "Recomendação",
+        "text": "Não há animações de movimento acionadas pela interação do usuário; ou Existe um mecanismo para desativar as animações de movimento acionadas pela interação do usuário; ou A animação de movimento é essencial para a funcionalidade ou informação transmitida.",
+        "wcag": [
+            {
+                "successCriterion": "2.3.3",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.15.3": {
+        "section": "5.15",
+        "sectionTitle": "Animação",
+        "title": "Flash intermitente",
+        "type": "Recomendação",
+        "text": "Não há conteúdo que pisque mais de três vezes em qualquer período de 1 s.",
+        "wcag": [
+            {
+                "successCriterion": "2.3.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.3.2",
+                "level": "AAA"
+            }
+        ],
+        "notes": [
+            "Cumprindo o descrito nesta subseção, cumpre-se também o requisito 5.15.4, Flash intermitente limitado."
+        ]
+    },
+
+    "5.15.4": {
+        "section": "5.15",
+        "sectionTitle": "Animação",
+        "title": "Flash intermitente limitado",
+        "type": "Requisito",
+        "text": "Todo conteúdo que pisca está abaixo dos limites de flash geral e flash vermelho.",
+        "wcag": [
+            {
+                "successCriterion": "2.3.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.16.1": {
+        "section": "5.16",
+        "sectionTitle": "Tempo",
+        "title": "Limite de tempo",
+        "type": "Recomendação",
+        "text": "Não há evento ou atividade no conteúdo com limite de tempo; ou O limite de tempo não é parte essencial do evento ou da atividade; ou O conteúdo é uma mídia sincronizada não interativa ou um evento em tempo real.",
+        "wcag": [
+            {
+                "successCriterion": "2.2.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.2.3",
+                "level": "AAA"
+            }
+        ],
+        "notes": [
+        "Cumprindo o descrito neste item, cumpre-se também o item 5.16.2, Limite de tempo ajustável."
+        ]
+    },
+
+    "5.16.2": {
+        "section": "5.16",
+        "sectionTitle": "Tempo",
+        "title": "Limite de tempo ajustável",
+        "type": "Requisito",
+        "text": "Há um mecanismo para desligar, ajustar ou estender o limite de tempo antes de atingi-lo; ou O limite de tempo é intrínseco ao conteúdo, essencial ou superior a 20 h.",
+        "wcag": [
+            {
+                "successCriterion": "2.2.1",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.16.3": {
+        "section": "5.16",
+        "sectionTitle": "Tempo",
+        "title": "Controle de atualização",
+        "type": "Requisito",
+        "text": "Não há atualização que inicie automaticamente e seja apresentada em paralelo com outro conteúdo; ou Existe um mecanismo para pausar, parar ou ocultar a atualização, ou para controlar a frequência da atualização; ou A atualização é essencial para a atividade.",
+        "wcag": [
+            {
+                "successCriterion": "2.2.2",
+                "level": "A"
+            }
+        ]
+    },
+
+    "5.16.4": {
+        "section": "5.16",
+        "sectionTitle": "Tempo",
+        "title": "Interrupções",
+        "type": "Recomendação",
+        "text": "Não há interrupções; ou Existe um mecanismo para adiar ou bloquear as interrupções; ou As interrupções envolvem uma emergência.",
+        "wcag": [
+            {
+                "successCriterion": "2.2.4",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.16.5": {
+        "section": "5.16",
+        "sectionTitle": "Tempo",
+        "title": "Reautenticação",
+        "type": "Recomendação",
+        "text": "Não há perda de dados quando uma sessão autenticada expira. O usuário pode continuar a atividade sem perda de dados após a nova autenticação; ou A perda de dados é essencial.",
+        "wcag": [
+            {
+                "successCriterion": "2.2.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.2.5",
+                "level": "AAA"
+            }
+        ]
+    },
+
+    "5.16.6": {
+        "section": "5.16",
+        "sectionTitle": "Tempo",
+        "title": "Tempo de inatividade",
+        "type": "Recomendação",
+        "text": "Não há perda de dados quando um limite de tempo de inatividade do usuário é atingido; ou Há um aviso sobre o limite de tempo de inatividade do usuário antes da perda de dados; ou O limite de tempo de inatividade do usuário sem perda de dados é de pelo menos 20 h.",
+        "wcag": [
+            {
+                "successCriterion": "2.2.1",
+                "level": "A"
+            },
+            {
+                "successCriterion": "2.2.6",
+                "level": "AAA"
+            }
+        ]
+    }
+}

@@ -10,6 +10,8 @@ const testsCatalog = {
     scs: "1.1.1",
     dis: "53322",
     result: "passed",
+    abnt_ref: "5.2.1,5.2.2",
+    abnt_ref_comp: "",
   },
   img_01b: {
     type: "prop",
@@ -22,6 +24,8 @@ const testsCatalog = {
     scs: "1.1.1",
     dis: "53322",
     result: "failed",
+    abnt_ref: "5.2.1,5.2.2",
+    abnt_ref_comp: "",
   },
   img_02: {
     type: "prop",
@@ -34,6 +38,8 @@ const testsCatalog = {
     scs: "1.1.1",
     dis: "41111",
     result: "warning",
+    abnt_ref: "5.2.1,5.2.2",
+    abnt_ref_comp: "",
   },
   img_03: {
     type: "decr",
@@ -48,6 +54,8 @@ const testsCatalog = {
     scs: "1.1.1,1.2.1",
     dis: "53211",
     result: "failed",
+    abnt_ref: "5.2.1,5.14.1,5.14.3",
+    abnt_ref_comp: "",
   },
   img_04: {
     type: "prop",
@@ -60,6 +68,8 @@ const testsCatalog = {
     scs: "1.1.1",
     dis: "54153",
     result: "warning",
+    abnt_ref: "",
+    abnt_ref_comp: "5.2.1",
   },
   area_01a: {
     type: "fals",
@@ -72,6 +82,8 @@ const testsCatalog = {
     scs: "1.1.1,2.4.4,2.4.9",
     dis: "54222",
     result: "passed",
+    abnt_ref: "5.2.6",
+    abnt_ref_comp: "",
   },
   area_01b: {
     type: "prop",
@@ -84,6 +96,8 @@ const testsCatalog = {
     scs: "1.1.1",
     dis: "53322",
     result: "failed",
+    abnt_ref: "5.2.6",
+    abnt_ref_comp: "",
   },
   inp_img_01a: {
     type: "fals",
@@ -96,6 +110,8 @@ const testsCatalog = {
     scs: "1.1.1,4.1.2",
     dis: "54211",
     result: "passed",
+    abnt_ref: "5.2.2,5.8.3",
+    abnt_ref_comp: "5.13.10",
   },
   inp_img_01b: {
     type: "prop",
@@ -108,6 +124,8 @@ const testsCatalog = {
     scs: "1.1.1,4.1.2",
     dis: "53322",
     result: "failed",
+    abnt_ref: "5.2.2,5.8.3",
+    abnt_ref_comp: "5.13.10",
   },
   a_04: {
     type: "fals",
@@ -120,6 +138,8 @@ const testsCatalog = {
     scs: "2.4.5",
     dis: "54353",
     result: "failed",
+    abnt_ref: "5.7.11",
+    abnt_ref_comp: "5.7.12",
   },
   a_03: {
     type: "decr",
@@ -134,6 +154,8 @@ const testsCatalog = {
     scs: "2.4.4,2.4.9,4.1.2",
     dis: "53322",
     result: "failed",
+    abnt_ref: "5.2.2",
+    abnt_ref_comp: "5.7.4",
   },
   a_05: {
     type: "prop",
@@ -146,6 +168,8 @@ const testsCatalog = {
     scs: "2.4.4,2.4.9",
     dis: "52132",
     result: "failed",
+    abnt_ref: "5.7.9",
+    abnt_ref_comp: "5.7.3,5.7.4",
   },
   a_09: {
     type: "decr",
@@ -160,6 +184,8 @@ const testsCatalog = {
     scs: "2.4.9",
     dis: "52122",
     result: "warning",
+    abnt_ref: "5.7.5",
+    abnt_ref_comp: "",
   },
   a_06: {
     type: "decr",
@@ -174,6 +200,8 @@ const testsCatalog = {
     scs: "1.1.1,2.4.4,2.4.9",
     dis: "54353",
     result: "failed",
+    abnt_ref: "5.7.10",
+    abnt_ref_comp: "",
   },
   a_07: {
     type: "fals",
@@ -188,6 +216,8 @@ const testsCatalog = {
     scs: "2.4.1",
     dis: "54253",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.13.12,5.13.11",
   },
   a_01a: {
     type: "true",
@@ -200,6 +230,8 @@ const testsCatalog = {
     scs: "2.4.1",
     dis: "43522",
     result: "warning",
+    abnt_ref: "5.7.12",
+    abnt_ref_comp: "5.7.11",
   },
   a_01b: {
     type: "fals",
@@ -212,6 +244,8 @@ const testsCatalog = {
     scs: "2.4.1",
     dis: "43522",
     result: "warning",
+    abnt_ref: "5.7.12",
+    abnt_ref_comp: "5.7.11",
   },
   a_02a: {
     type: "fals",
@@ -224,6 +258,8 @@ const testsCatalog = {
     scs: "2.4.1",
     dis: "43522",
     result: "failed",
+    abnt_ref: "5.7.11",
+    abnt_ref_comp: "5.7.12",
   },
   a_02b: {
     type: "true",
@@ -236,6 +272,8 @@ const testsCatalog = {
     scs: "2.4.1",
     dis: "43522",
     result: "warning",
+    abnt_ref: "5.7.11",
+    abnt_ref_comp: "5.7.12",
   },
   hx_01a: {
     type: "fals",
@@ -248,6 +286,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "54322",
     result: "failed",
+    abnt_ref: "5.3.1",
+    abnt_ref_comp: "5.13.12,5.13.11",
   },
   hx_01b: {
     type: "true",
@@ -260,6 +300,8 @@ const testsCatalog = {
     scs: "1.3.1,2.4.10",
     dis: "54343",
     result: "warning",
+    abnt_ref: "5.3.1",
+    abnt_ref_comp: "5.13.12,5.13.11",
   },
   hx_01c: {
     type: "fals",
@@ -272,6 +314,8 @@ const testsCatalog = {
     scs: "1.3.1,2.4.10",
     dis: "54343",
     result: "failed",
+    abnt_ref: "5.3.4",
+    abnt_ref_comp: "",
   },
   hx_03: {
     type: "prop",
@@ -284,6 +328,8 @@ const testsCatalog = {
     scs: "1.3.1,2.4.10",
     dis: "54343",
     result: "failed",
+    abnt_ref: "5.3.4",
+    abnt_ref_comp: "",
   },
   hx_02: {
     type: "true",
@@ -296,6 +342,8 @@ const testsCatalog = {
     scs: "2.4.6",
     dis: "54253",
     result: "failed",
+    abnt_ref: "5.3.1",
+    abnt_ref_comp: "5.13.10,5.2.1",
   },
   list_01: {
     type: "decr",
@@ -310,6 +358,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "53342",
     result: "failed",
+    abnt_ref: "5.5.1",
+    abnt_ref_comp: "5.5.2,5.7.15",
   },
   br_01: {
     type: "decr",
@@ -324,6 +374,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "53342",
     result: "failed",
+    abnt_ref: "5.5.1",
+    abnt_ref_comp: "5.5.2",
   },
   field_02: {
     type: "decr",
@@ -338,6 +390,8 @@ const testsCatalog = {
     scs: "1.3.1,3.3.2",
     dis: "54152",
     result: "warning",
+    abnt_ref: "5.9.6",
+    abnt_ref_comp: "",
   },
   field_01: {
     type: "true",
@@ -350,6 +404,8 @@ const testsCatalog = {
     scs: "1.3.1,3.3.2",
     dis: "54152",
     result: "failed",
+    abnt_ref: "5.9.6",
+    abnt_ref_comp: "",
   },
   label_02: {
     type: "decr",
@@ -364,6 +420,8 @@ const testsCatalog = {
     scs: "1.3.1,3.3.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.9.2",
+    abnt_ref_comp: "5.9.3,5.9.4,5.9.7",
   },
   input_02b: {
     type: "fals",
@@ -376,6 +434,8 @@ const testsCatalog = {
     scs: "1.1.1,1.3.1,3.3.2,4.1.2",
     dis: "54532",
     result: "passed",
+    abnt_ref: "5.9.1",
+    abnt_ref_comp: "5.9.3,5.13.10",
   },
   input_02: {
     type: "prop",
@@ -388,6 +448,8 @@ const testsCatalog = {
     scs: "1.1.1,1.3.1,3.3.2,4.1.2",
     dis: "54532",
     result: "failed",
+    abnt_ref: "5.9.1",
+    abnt_ref_comp: "5.9.3,5.13.10",
   },
   input_01: {
     type: "prop",
@@ -400,6 +462,8 @@ const testsCatalog = {
     scs: "1.1.1,1.3.1,3.3.2,4.1.2",
     dis: "53122",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "",
   },
   focus_01: {
     type: "true",
@@ -412,6 +476,8 @@ const testsCatalog = {
     scs: "2.1.1,2.4.7,3.2.1",
     dis: "54142",
     result: "failed",
+    abnt_ref: "5.1.1",
+    abnt_ref_comp: "",
   },
   input_03: {
     type: "true",
@@ -424,6 +490,8 @@ const testsCatalog = {
     scs: "1.1.1",
     dis: "54211",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "",
   },
   form_01a: {
     type: "fals",
@@ -436,6 +504,8 @@ const testsCatalog = {
     scs: "3.2.2",
     dis: "21211",
     result: "passed",
+    abnt_ref: "5.9.14",
+    abnt_ref_comp: "",
   },
   form_01b: {
     type: "prop",
@@ -448,6 +518,8 @@ const testsCatalog = {
     scs: "3.2.2",
     dis: "21211",
     result: "failed",
+    abnt_ref: "5.9.14",
+    abnt_ref_comp: "",
   },
   table_02: {
     type: "prop",
@@ -460,6 +532,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "52211",
     result: "failed",
+    abnt_ref: "5.6.5",
+    abnt_ref_comp: "5.6.4",
   },
   table_03: {
     type: "prop",
@@ -472,6 +546,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "33152",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "",
   },
   table_01: {
     type: "prop",
@@ -484,6 +560,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "51421",
     result: "warning",
+    abnt_ref: "5.6.5",
+    abnt_ref_comp: "5.6.4",
   },
   table_06: {
     type: "decr",
@@ -498,6 +576,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "53211",
     result: "failed",
+    abnt_ref: "5.6.3",
+    abnt_ref_comp: "",
   },
   scope_01: {
     type: "decr",
@@ -512,6 +592,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "53353",
     result: "failed",
+    abnt_ref: "5.6.3",
+    abnt_ref_comp: "",
   },
   table_05a: {
     type: "decr",
@@ -526,6 +608,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "53352",
     result: "failed",
+    abnt_ref: "5.6.2",
+    abnt_ref_comp: "",
   },
   table_04: {
     type: "prop",
@@ -538,6 +622,8 @@ const testsCatalog = {
     scs: "1.3.2",
     dis: "53311",
     result: "failed",
+    abnt_ref: "5.6.2",
+    abnt_ref_comp: "",
   },
   iframe_01: {
     type: "prop",
@@ -550,6 +636,8 @@ const testsCatalog = {
     scs: "2.4.1,4.1.2",
     dis: "53222",
     result: "failed",
+    abnt_ref: "5.13.4",
+    abnt_ref_comp: "5.13.10",
   },
   frame_01: {
     type: "prop",
@@ -562,6 +650,8 @@ const testsCatalog = {
     scs: "2.4.1,4.1.2",
     dis: "53222",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "",
   },
   win_01: {
     type: "true",
@@ -574,6 +664,8 @@ const testsCatalog = {
     scs: "3.2.5",
     dis: "53454",
     result: "warning",
+    abnt_ref: "5.8.8",
+    abnt_ref_comp: "5.7.6",
   },
   abbr_01: {
     type: "true",
@@ -586,6 +678,8 @@ const testsCatalog = {
     scs: "3.1.4",
     dis: "42153",
     result: "failed",
+    abnt_ref: "5.12.11",
+    abnt_ref_comp: "",
   },
   css_01: {
     type: "decr",
@@ -600,6 +694,8 @@ const testsCatalog = {
     scs: "1.4.8,1.4.12",
     dis: "15153",
     result: "warning",
+    abnt_ref: "5.12.1",
+    abnt_ref_comp: "",
   },
   justif_txt_01: {
     type: "decr",
@@ -614,6 +710,8 @@ const testsCatalog = {
     scs: "1.4.8",
     dis: "15152",
     result: "failed",
+    abnt_ref: "5.12.5",
+    abnt_ref_comp: "",
   },
   justif_txt_02: {
     type: "decr",
@@ -628,6 +726,8 @@ const testsCatalog = {
     scs: "1.4.8",
     dis: "14142",
     result: "warning",
+    abnt_ref: "5.12.5",
+    abnt_ref_comp: "",
   },
   font_02: {
     type: "prop",
@@ -640,6 +740,8 @@ const testsCatalog = {
     scs: "1.4.4",
     dis: "15123",
     result: "failed",
+    abnt_ref: "5.12.7",
+    abnt_ref_comp: "",
   },
   layout_03: {
     type: "decr",
@@ -654,6 +756,8 @@ const testsCatalog = {
     scs: "1.4.4,1.4.8",
     dis: "15222",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.12.7,5.10.4",
   },
   values_02a: {
     type: "decr",
@@ -668,6 +772,8 @@ const testsCatalog = {
     scs: "1.4.8",
     dis: "15113",
     result: "warning",
+    abnt_ref: "5.12.7",
+    abnt_ref_comp: "5.10.4",
   },
   values_02b: {
     type: "true",
@@ -680,6 +786,8 @@ const testsCatalog = {
     scs: "1.4.8",
     dis: "15113",
     result: "passed",
+    abnt_ref: "5.12.7",
+    abnt_ref_comp: "5.10.4",
   },
   values_01a: {
     type: "decr",
@@ -694,6 +802,8 @@ const testsCatalog = {
     scs: "1.4.4",
     dis: "15222",
     result: "warning",
+    abnt_ref: "",
+    abnt_ref_comp: "5.12.7,5.13.5,5.10.4",
   },
   values_01b: {
     type: "true",
@@ -706,6 +816,8 @@ const testsCatalog = {
     scs: "1.4.4",
     dis: "15222",
     result: "passed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.12.7,5.13.5,5.10.4",
   },
   color_02: {
     type: "decr",
@@ -720,6 +832,8 @@ const testsCatalog = {
     scs: "1.4.3",
     dis: "15113",
     result: "failed",
+    abnt_ref: "5.11.3",
+    abnt_ref_comp: "",
   },
    color_02_b: {
     type: "decr",
@@ -747,6 +861,8 @@ const testsCatalog = {
     scs: "1.4.3,1.4.6,1.4.8",
     dis: "13113",
     result: "warning",
+    abnt_ref: "5.11.3",
+    abnt_ref_comp: "5.11.2",
   },
   blink_02: {
     type: "true",
@@ -759,6 +875,8 @@ const testsCatalog = {
     scs: "2.2.2",
     dis: "15152",
     result: "failed",
+    abnt_ref: "5.15.1",
+    abnt_ref_comp: "",
   },
   ehandler_03: {
     type: "true",
@@ -771,6 +889,8 @@ const testsCatalog = {
     scs: "2.1.1,2.1.3",
     dis: "52522",
     result: "passed",
+    abnt_ref: "5.1.12",
+    abnt_ref_comp: "5.1.13",
   },
   ehandler_02: {
     type: "prop",
@@ -783,6 +903,8 @@ const testsCatalog = {
     scs: "2.1.1,2.1.3",
     dis: "53511",
     result: "failed",
+    abnt_ref: "5.1.12",
+    abnt_ref_comp: "5.1.13",
   },
   ehandler_04: {
     type: "prop",
@@ -795,6 +917,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43411",
     result: "failed",
+    abnt_ref: "5.13.12",
+    abnt_ref_comp: "",
   },
   w3c_validator_01a: {
     type: "fals",
@@ -807,6 +931,8 @@ const testsCatalog = {
     scs: "4.1.1",
     dis: "22232",
     result: "passed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.13.11",
   },
   w3c_validator_01b: {
     type: "decr",
@@ -821,6 +947,8 @@ const testsCatalog = {
     scs: "4.1.1",
     dis: "22232",
     result: "warning",
+    abnt_ref: "",
+    abnt_ref_comp: "5.13.11",
   },
   font_01: {
     type: "decr",
@@ -835,6 +963,8 @@ const testsCatalog = {
     scs: "1.3.1,1.4.4,1.4.5,1.4.9",
     dis: "33111",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "",
   },
   layout_01a: {
     type: "fals",
@@ -847,6 +977,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "34212",
     result: "passed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.13.12,5.13.11",
   },
   layout_01b: {
     type: "decr",
@@ -861,6 +993,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "34212",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.13.12,5.13.11",
   },
   lang_01: {
     type: "true",
@@ -873,6 +1007,8 @@ const testsCatalog = {
     scs: "3.1.1",
     dis: "53112",
     result: "warning",
+    abnt_ref: "5.13.2",
+    abnt_ref_comp: "",
   },
   lang_03: {
     type: "true",
@@ -885,6 +1021,8 @@ const testsCatalog = {
     scs: "3.1.1",
     dis: "53112",
     result: "failed",
+    abnt_ref: "5.13.2",
+    abnt_ref_comp: "",
   },
   lang_02: {
     type: "true",
@@ -897,6 +1035,8 @@ const testsCatalog = {
     scs: "3.1.1",
     dis: "53112",
     result: "failed",
+    abnt_ref: "5.13.2",
+    abnt_ref_comp: "",
   },
   lang_04: {
     type: "true",
@@ -909,6 +1049,8 @@ const testsCatalog = {
     scs: "3.1.1",
     dis: "53112",
     result: "failed",
+    abnt_ref: "5.13.2",
+    abnt_ref_comp: "",
   },
   title_02: {
     type: "true",
@@ -921,6 +1063,8 @@ const testsCatalog = {
     scs: "2.4.2",
     dis: "52112",
     result: "failed",
+    abnt_ref: "5.13.1",
+    abnt_ref_comp: "",
   },
   title_03: {
     type: "true",
@@ -933,6 +1077,8 @@ const testsCatalog = {
     scs: "2.4.2",
     dis: "33151",
     result: "failed",
+    abnt_ref: "5.13.1",
+    abnt_ref_comp: "",
   },
   title_06: {
     type: "true",
@@ -945,6 +1091,8 @@ const testsCatalog = {
     scs: "2.4.2",
     dis: "52112",
     result: "passed",
+    abnt_ref: "5.13.1",
+    abnt_ref_comp: "",
   },
   title_04: {
     type: "decr",
@@ -959,6 +1107,8 @@ const testsCatalog = {
     scs: "2.4.2",
     dis: "42253",
     result: "warning",
+    abnt_ref: "",
+    abnt_ref_comp: "5.13.1",
   },
   title_05: {
     type: "true",
@@ -971,6 +1121,8 @@ const testsCatalog = {
     scs: "2.4.2",
     dis: "42253",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.13.1",
   },
   title_01: {
     type: "true",
@@ -983,6 +1135,8 @@ const testsCatalog = {
     scs: "2.4.2",
     dis: "52112",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "",
   },
   link_01: {
     type: "true",
@@ -995,6 +1149,8 @@ const testsCatalog = {
     scs: "2.4.5,2.4.8",
     dis: "55554",
     result: "passed",
+    abnt_ref: "5.7.14",
+    abnt_ref_comp: "",
   },
   meta_01: {
     type: "true",
@@ -1007,6 +1163,8 @@ const testsCatalog = {
     scs: "2.2.1,2.2.4,3.2.5",
     dis: "43353",
     result: "warning",
+    abnt_ref: "5.16.2",
+    abnt_ref_comp: "5.16.3,5.8.8",
   },
   meta_02: {
     type: "true",
@@ -1019,6 +1177,8 @@ const testsCatalog = {
     scs: "2.2.1,2.2.4",
     dis: "43353",
     result: "warning",
+    abnt_ref: "5.16.2",
+    abnt_ref_comp: "5.16.3,5.8.8",
   },
   heading_01: {
     type: "true",
@@ -1031,6 +1191,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.3.1",
+    abnt_ref_comp: "5.3.2,5.3.5",
   },
   heading_02: {
     type: "prop",
@@ -1043,6 +1205,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.3.1",
+    abnt_ref_comp: "5.3.2,5.3.5",
   },
   heading_03: {
     type: "true",
@@ -1055,6 +1219,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.3.3",
+    abnt_ref_comp: "5.3.1",
   },
   heading_04: {
     type: "fals",
@@ -1067,6 +1233,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.3.3",
+    abnt_ref_comp: "5.3.1",
   },
   aria_01: {
     type: "true",
@@ -1079,6 +1247,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.12",
+    abnt_ref_comp: "5.13.11,5.13.13",
   },
   aria_02: {
     type: "true",
@@ -1091,6 +1261,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.12",
+    abnt_ref_comp: "5.13.13",
   },
   aria_03: {
     type: "true",
@@ -1103,6 +1275,8 @@ const testsCatalog = {
     scs: "1.3.1,4.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.13",
+    abnt_ref_comp: "5.13.12",
   },
   aria_04: {
     type: "fals",
@@ -1115,6 +1289,8 @@ const testsCatalog = {
     scs: "1.3.1,4.1.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.13",
+    abnt_ref_comp: "5.13.12",
   },
   aria_05: {
     type: "true",
@@ -1127,6 +1303,8 @@ const testsCatalog = {
     scs: "1.3.1,4.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.13",
+    abnt_ref_comp: "5.13.12,5.13.11",
   },
   aria_06: {
     type: "fals",
@@ -1139,6 +1317,8 @@ const testsCatalog = {
     scs: "1.3.1,4.1.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.13",
+    abnt_ref_comp: "5.13.12,5.13.11",
   },
   aria_07: {
     type: "true",
@@ -1151,6 +1331,8 @@ const testsCatalog = {
     scs: "1.3.1,4.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.13",
+    abnt_ref_comp: "5.13.12",
   },
   aria_08: {
     type: "fals",
@@ -1163,6 +1345,8 @@ const testsCatalog = {
     scs: "1.3.1,4.1.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.13",
+    abnt_ref_comp: "5.13.12",
   },
   aria_09: {
     type: "prop",
@@ -1175,6 +1359,8 @@ const testsCatalog = {
     scs: "1.3.1,4.1.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.13",
+    abnt_ref_comp: "5.13.12,5.13.10",
   },
   aria_10: {
     type: "true",
@@ -1187,6 +1373,8 @@ const testsCatalog = {
     scs: "1.3.1,4.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.13",
+    abnt_ref_comp: "5.13.12,5.13.10",
   },
   audio_video_01: {
     type: "true",
@@ -1199,6 +1387,8 @@ const testsCatalog = {
     scs: "1.4.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.14.7",
+    abnt_ref_comp: "",
   },
   audio_video_02: {
     type: "fals",
@@ -1211,6 +1401,8 @@ const testsCatalog = {
     scs: "1.4.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.14.7",
+    abnt_ref_comp: "",
   },
   autocomplete_01: {
     type: "true",
@@ -1223,6 +1415,8 @@ const testsCatalog = {
     scs: "1.3.5",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.9.8",
+    abnt_ref_comp: "5.13.9",
   },
   autocomplete_02: {
     type: "fals",
@@ -1235,6 +1429,8 @@ const testsCatalog = {
     scs: "1.3.5",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.9.8",
+    abnt_ref_comp: "5.13.9",
   },
   button_01: {
     type: "true",
@@ -1247,6 +1443,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.8.3",
+    abnt_ref_comp: "5.13.10",
   },
   button_02: {
     type: "prop",
@@ -1259,6 +1457,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.8.3",
+    abnt_ref_comp: "5.13.10",
   },
   element_01: {
     type: "true",
@@ -1271,6 +1471,8 @@ const testsCatalog = {
     scs: "2.4.7",
     dis: "43353",
     result: "warning",
+    abnt_ref: "5.1.1",
+    abnt_ref_comp: "",
   },
   element_02: {
     type: "true",
@@ -1283,6 +1485,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.12",
+    abnt_ref_comp: "5.13.13",
   },
   element_03: {
     type: "fals",
@@ -1295,6 +1499,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.12",
+    abnt_ref_comp: "5.13.13",
   },
   element_04: {
     type: "true",
@@ -1307,6 +1513,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.12",
+    abnt_ref_comp: "5.13.13,5.2.3",
   },
   element_05: {
     type: "fals",
@@ -1319,6 +1527,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.12",
+    abnt_ref_comp: "5.13.13,5.2.3",
   },
   element_06: {
     type: "true",
@@ -1331,6 +1541,8 @@ const testsCatalog = {
     scs: "3.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.3",
+    abnt_ref_comp: "",
   },
   element_07: {
     type: "fals",
@@ -1343,6 +1555,8 @@ const testsCatalog = {
     scs: "3.1.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.3",
+    abnt_ref_comp: "",
   },
   element_08: {
     type: "true",
@@ -1355,6 +1569,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.12",
+    abnt_ref_comp: "5.13.13,5.13.11",
   },
   element_09: {
     type: "fals",
@@ -1367,6 +1583,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.12",
+    abnt_ref_comp: "5.13.13,5.13.11",
   },
   element_10: {
     type: "true",
@@ -1379,6 +1597,8 @@ const testsCatalog = {
     scs: "4.1.2,1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.13",
+    abnt_ref_comp: "5.13.12,5.13.11",
   },
   headers_01: {
     type: "true",
@@ -1391,6 +1611,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.6.3",
+    abnt_ref_comp: "5.6.1",
   },
   headers_02: {
     type: "prop",
@@ -1403,6 +1625,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.6.3",
+    abnt_ref_comp: "5.6.1",
   },
   id_01: {
     type: "true",
@@ -1415,6 +1639,8 @@ const testsCatalog = {
     scs: "4.1.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.13.12",
   },
   id_02: {
     type: "prop",
@@ -1427,6 +1653,8 @@ const testsCatalog = {
     scs: "4.1.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.13.12",
   },
   iframe_02: {
     type: "true",
@@ -1439,6 +1667,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.8.4",
+    abnt_ref_comp: "5.8.5,5.13.4",
   },
   iframe_03: {
     type: "prop",
@@ -1451,6 +1681,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "warning",
+    abnt_ref: "5.8.4",
+    abnt_ref_comp: "5.8.5,5.13.4",
   },
   iframe_04: {
     type: "true",
@@ -1463,6 +1695,8 @@ const testsCatalog = {
     scs: "2.1.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.1.12",
+    abnt_ref_comp: "5.1.5,5.1.13",
   },
   iframe_05: {
     type: "fals",
@@ -1477,6 +1711,8 @@ const testsCatalog = {
     scs: "2.1.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.1.12",
+    abnt_ref_comp: "5.1.5,5.1.13",
   },
   letter_01: {
     type: "true",
@@ -1489,6 +1725,8 @@ const testsCatalog = {
     scs: "1.4.12",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.12.3",
+    abnt_ref_comp: "",
   },
   letter_02: {
     type: "decr",
@@ -1503,6 +1741,8 @@ const testsCatalog = {
     scs: "1.4.12",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.12.3",
+    abnt_ref_comp: "",
   },
   a_10: {
     type: "true",
@@ -1515,6 +1755,8 @@ const testsCatalog = {
     scs: "4.1.2,2.4.4,2.4.9",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.10",
+    abnt_ref_comp: "5.7.3,5.7.4",
   },
   a_11: {
     type: "prop",
@@ -1527,6 +1769,8 @@ const testsCatalog = {
     scs: "4.1.2,2.4.4,2.4.9",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.10",
+    abnt_ref_comp: "5.7.3,5.7.4",
   },
   a_12: {
     type: "true",
@@ -1539,6 +1783,8 @@ const testsCatalog = {
     scs: "2.4.4",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.7.5",
+    abnt_ref_comp: "5.7.4",
   },
   a_13: {
     type: "prop",
@@ -1551,6 +1797,8 @@ const testsCatalog = {
     scs: "2.4.4",
     dis: "43353",
     result: "warning",
+    abnt_ref: "5.7.5",
+    abnt_ref_comp: "5.7.4",
   },
   menuItem_01: {
     type: "true",
@@ -1563,6 +1811,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.10",
+    abnt_ref_comp: "5.13.12",
   },
   menuItem_02: {
     type: "prop",
@@ -1575,6 +1825,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.10",
+    abnt_ref_comp: "5.13.12",
   },
   meta_03: {
     type: "true",
@@ -1587,6 +1839,8 @@ const testsCatalog = {
     scs: "2.2.4,3.2.5",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.16.2",
+    abnt_ref_comp: "5.16.3,5.8.8",
   },
   meta_04: {
     type: "fals",
@@ -1599,6 +1853,8 @@ const testsCatalog = {
     scs: "2.2.4,3.2.5",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.16.2",
+    abnt_ref_comp: "5.16.3,5.8.8",
   },
   meta_05: {
     type: "true",
@@ -1611,6 +1867,8 @@ const testsCatalog = {
     scs: "1.4.4",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.5",
+    abnt_ref_comp: "5.12.7",
   },
   object_01: {
     type: "true",
@@ -1623,6 +1881,8 @@ const testsCatalog = {
     scs: "1.1.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.13.10",
   },
   object_02: {
     type: "prop",
@@ -1635,6 +1895,8 @@ const testsCatalog = {
     scs: "1.1.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.13.10",
   },
   orientation_01: {
     type: "true",
@@ -1647,6 +1909,8 @@ const testsCatalog = {
     scs: "1.3.4",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.10.3",
+    abnt_ref_comp: "",
   },
   orientation_02: {
     type: "fals",
@@ -1659,6 +1923,8 @@ const testsCatalog = {
     scs: "1.3.4",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.10.3",
+    abnt_ref_comp: "",
   },
   role_01: {
     type: "true",
@@ -1671,6 +1937,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.12",
+    abnt_ref_comp: "5.13.13",
   },
   role_02: {
     type: "decr",
@@ -1685,6 +1953,8 @@ const testsCatalog = {
     scs: "4.1.2",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.12",
+    abnt_ref_comp: "5.13.13",
   },
   scrollable_01: {
     type: "true",
@@ -1697,6 +1967,8 @@ const testsCatalog = {
     scs: "2.1.1,2.1.3",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.1.13",
+    abnt_ref_comp: "5.1.12",
   },
   scrollable_02: {
     type: "prop",
@@ -1709,6 +1981,8 @@ const testsCatalog = {
     scs: "2.1.1,2.1.3",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.1.13",
+    abnt_ref_comp: "5.1.12",
   },
   svg_01: {
     type: "true",
@@ -1721,6 +1995,8 @@ const testsCatalog = {
     scs: "1.1.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.2.1,5.2.2",
   },
   svg_02: {
     type: "prop",
@@ -1733,6 +2009,8 @@ const testsCatalog = {
     scs: "1.1.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "",
+    abnt_ref_comp: "5.2.1,5.2.2",
   },
   table_07: {
     type: "true",
@@ -1745,6 +2023,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.6.3",
+    abnt_ref_comp: "5.6.1",
   },
   table_08: {
     type: "prop",
@@ -1757,6 +2037,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.6.3",
+    abnt_ref_comp: "5.6.1",
   },
   textC_01: {
     type: "true",
@@ -1769,6 +2051,8 @@ const testsCatalog = {
     scs: "1.4.6",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.11.2",
+    abnt_ref_comp: "",
   },
   textC_02: {
     type: "fals",
@@ -1781,6 +2065,8 @@ const testsCatalog = {
     scs: "1.4.6",
     dis: "43353",
     result: "warning",
+    abnt_ref: "5.11.2",
+    abnt_ref_comp: "",
   },
   video_01: {
     type: "true",
@@ -1793,6 +2079,8 @@ const testsCatalog = {
     scs: "1.2.2,1.2.4",
     dis: "43353",
     result: "warning",
+    abnt_ref: "5.14.2",
+    abnt_ref_comp: "5.14.3",
   },
   video_02: {
     type: "true",
@@ -1805,6 +2093,8 @@ const testsCatalog = {
     scs: "1.2.3,1.2.5,1.2.7",
     dis: "43353",
     result: "warning",
+    abnt_ref: "5.14.4,5.14.3",
+    abnt_ref_comp: "5.14.5",
   },
   label_01: {
     type: "true",
@@ -1817,6 +2107,8 @@ const testsCatalog = {
     scs: "2.5.3",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.13.7",
+    abnt_ref_comp: "5.13.10",
   },
   label_03: {
     type: "fals",
@@ -1829,6 +2121,8 @@ const testsCatalog = {
     scs: "2.5.3",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.13.7",
+    abnt_ref_comp: "5.13.10",
   },
   word_01: {
     type: "true",
@@ -1841,6 +2135,8 @@ const testsCatalog = {
     scs: "1.4.12",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.12.4",
+    abnt_ref_comp: "",
   },
   word_02: {
     type: "fals",
@@ -1853,6 +2149,8 @@ const testsCatalog = {
     scs: "1.4.12",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.12.4",
+    abnt_ref_comp: "",
   },
   css_02: {
     type: "true",
@@ -1865,6 +2163,8 @@ const testsCatalog = {
     scs: "1.4.4",
     dis: "43353",
     result: "warning",
+    abnt_ref: "5.12.7",
+    abnt_ref_comp: "5.10.4",
   },
   landmark_01: {
     type: "true",
@@ -1877,6 +2177,8 @@ const testsCatalog = {
     scs: "1.3.1,2.4.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_02: {
     type: "fals",
@@ -1889,6 +2191,8 @@ const testsCatalog = {
     scs: "1.3.1,2.4.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_03: {
     type: "true",
@@ -1901,6 +2205,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_04: {
     type: "fals",
@@ -1913,6 +2219,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_05: {
     type: "true",
@@ -1925,6 +2233,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_06: {
     type: "fals",
@@ -1937,6 +2247,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_07: {
     type: "true",
@@ -1949,6 +2261,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_08: {
     type: "fals",
@@ -1961,6 +2275,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_09: {
     type: "true",
@@ -1973,6 +2289,8 @@ const testsCatalog = {
     scs: "1.3.1,2.4.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_10: {
     type: "fals",
@@ -1985,6 +2303,8 @@ const testsCatalog = {
     scs: "1.3.1,2.4.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_11: {
     type: "true",
@@ -1997,6 +2317,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_12: {
     type: "fals",
@@ -2009,6 +2331,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_13: {
     type: "true",
@@ -2021,6 +2345,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   landmark_14: {
     type: "fals",
@@ -2033,6 +2359,8 @@ const testsCatalog = {
     scs: "1.3.1,2.4.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.4.1",
+    abnt_ref_comp: "5.4.2",
   },
   listitem_01: {
     type: "true",
@@ -2045,6 +2373,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.5.1",
+    abnt_ref_comp: "5.5.2",
   },
   listitem_02: {
     type: "prop",
@@ -2057,6 +2387,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.5.1",
+    abnt_ref_comp: "5.5.2",
   },
   list_02: {
     type: "true",
@@ -2069,6 +2401,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.5.1",
+    abnt_ref_comp: "5.5.2",
   },
   list_03: {
     type: "prop",
@@ -2081,6 +2415,8 @@ const testsCatalog = {
     scs: "1.3.1",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.5.1",
+    abnt_ref_comp: "5.5.2",
   },
   list_04: {
     type: "true",
@@ -2093,6 +2429,8 @@ const testsCatalog = {
     scs: "3.1.3",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.5.1",
+    abnt_ref_comp: "5.12.10",
   },
   list_05: {
     type: "prop",
@@ -2105,6 +2443,8 @@ const testsCatalog = {
     scs: "3.1.3",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.5.1",
+    abnt_ref_comp: "5.12.10",
   },
   list_06: {
     type: "true",
@@ -2117,6 +2457,8 @@ const testsCatalog = {
     scs: "3.1.3",
     dis: "43353",
     result: "passed",
+    abnt_ref: "5.5.1",
+    abnt_ref_comp: "5.12.10",
   },
   list_07: {
     type: "prop",
@@ -2129,6 +2471,8 @@ const testsCatalog = {
     scs: "3.1.3",
     dis: "43353",
     result: "failed",
+    abnt_ref: "5.5.1",
+    abnt_ref_comp: "5.12.10",
   },
 };
 

@@ -21,10 +21,7 @@ export function registrarRoteadorDeMensagens() {
       }
 
       try {
-        const responseHtml = await chrome.tabs.sendMessage(activeTab.id, {
-          action: ACOES.CAPTURAR_HTML,
-          sanitizar: true
-        });
+        const responseHtml = await chrome.tabs.sendMessage(activeTab.id, { action: ACOES.CAPTURAR_HTML });
         if (!responseHtml?.sucesso || typeof responseHtml.html !== 'string' || !responseHtml.html.trim()) {
           sendResponse({ sucesso: false, erro: 'Falha ao capturar o HTML da página.' });
           return;

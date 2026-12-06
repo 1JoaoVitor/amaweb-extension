@@ -90,7 +90,8 @@ Como *trade-off* das restrições de segurança dos navegadores modernos:
 ## Documentação Complementar
 
 Para aprofundamento nos processos de engenharia, consulte o diretório `docs/`:
-* `RELATORIO-FINAL-TCC.md`: Histórico completo de desenvolvimento, desafios solucionados e limitações da versão final.
-* `RESUMO-DESENVOLVIMENTO-TCC.md`: Guia focado na arquitetura e resolução de problemas estruturais.
-* `INVESTIGACAO-SANITIZACAO-E-CAPTURA.md`: Estudo aprofundado sobre o impacto da sanitização nos resultados do motor de avaliação.
-* `MELHORIAS.md` / `RELATORIO-REVISAO-E-MELHORIAS.md`: Roadmap histórico de correções aplicadas.
+* `DOCUMENTACAO-TCC.md`: Documento consolidado com arquitetura, processo de desenvolvimento, desafios, bugs corrigidos, investigações, validação e material de apoio ao texto do TCC.
+* `ANALISE-DIVERGENCIA-MODALIDADES.md` e `ANALISE-COMPLEMENTARIDADE-MODALIDADES.md`: Análises técnicas da diferença entre as modalidades de avaliação (URL × HTML).
+* `testes-portal-extensao.md`: Registro das rodadas de avaliação técnica e equivalência com o portal.
+* `referencia-amaweb/`: Arquivos de referência do portal (catálogo de regras, cores, critérios).
+* `test-pages/`: Fixtures HTML locais para testes reprodutíveis.

@@ -1,4 +1,4 @@
-const API_URL = 'https://amaweb.unifesp.br/server/amp/eval/html';
+const API_URL = 'https://ases.unifesp.br/server/amp/eval/html';
 const REQUEST_TIMEOUT_MS = 300000;
 
 export async function avaliarHtml(html) {
