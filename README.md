@@ -73,7 +73,6 @@ npm test
 
 - `extension/` — código-fonte da extensão (Manifest V3).
 - `tests/` — testes unitários dos módulos de núcleo.
-- `docs/Trabalho_de_Conclusão_de_Curso___João_Vitor_Evangelista_de_Souza/` — texto completo do trabalho em LaTeX.
 - `docs/RESULTADOS-TESTES-SITES.md` — registro das rodadas de avaliação e comparação entre extensão e portal.
 - `docs/Testes Extensão/` — HTMLs capturados, relatórios JSON exportados (com dados do SEI anonimizados) e scripts de medição.
 - `docs/referencia-amaweb/` e `docs/test-pages/` — arquivos de referência do catálogo de regras e páginas locais de teste.
