@@ -1,0 +1,397 @@
+[
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "1.1.1",
+    "Descricao": "Encontrei {{value}} imagem na página que não tem o necessário equivalente alternativo em texto.",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "The test target doesn't have an accessible name.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<img src=\"/sbe-web/comum/imagens/datapromlogotransparentebranca.png\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(3) > a:nth-child(1) > img:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "1.1.1 4.1.2",
+    "Descricao": "Constatei que todos os botões gráficos da página fazem uso do atributo alt.",
+    "Numero de ocorrencias": 3,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "The test target has an accessible name.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<input type=\"image\" title=\"Entrar\" class=\"botaoSubmit\" src=\"/sbe-web/especifico/imagens/btn_login.png\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(2) > input:nth-child(1)",
+          "accessibleName": "Entrar"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "2.4.4 2.4.9",
+    "Descricao": "Identifiquei {{value}} casos em que o atributo title do elemento link se limita a repetir o texto existente no link.",
+    "Numero de ocorrencias": 2,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "The element contains a title attribute equal to the text in the link",
+      "elementosHtml": [
+        {
+          "htmlCode": "<a href=\"/sbe-web/login/recuperarSenha.html\" class=\"linkInicial\" title=\"Esqueceu sua senha? Clique aqui.\">\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/cadastrotemp/cadastrarTemp.html\" class=\"linkInicial\" title=\"Faça seu cadastro, clique aqui.\">\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(3)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Aviso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "2.4.1",
+    "Descricao": "Constatei que a primeira hiperligação da página não permite saltar diretamente para a área do conteúdo principal.",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "The first focusable control on the Web page is not a link.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<input type=\"text\" name=\"nomeUsuario\" size=\"16\" maxlength=\"50\" value=\"\" id=\"nomeUsuario\" style=\"width: 135px\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > span:nth-child(2) > input:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "1.3.1",
+    "Descricao": "Constatei que esta página não tem cabeçalho",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "This page doesn't use headings.",
+      "elementosHtml": []
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "1.1.1 1.3.1 3.3.2 4.1.2",
+    "Descricao": "Encontrei {{value}} controle de formulário sem nome acessível.",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "The test target accessible name doesn't exist or it's empty ('').",
+      "elementosHtml": [
+        {
+          "htmlCode": "<input type=\"text\" name=\"nomeUsuario\" size=\"16\" maxlength=\"50\" value=\"\" id=\"nomeUsuario\" style=\"width: 135px\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > span:nth-child(2) > input:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "3.2.2",
+    "Descricao": "Constatei que todos os formulários têm um botão para submeter os dados ao servidor.",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "The form contains one of the following elements input[type~='submit image'], button[type='submit'].",
+      "elementosHtml": [
+        {
+          "htmlCode": "<form id=\"login\" name=\"entrar\" onsubmit=\"javascript:preencherResolucao();\" action=\"/sbe-web/login/login.html\" method=\"post\">\n\t\n\t\n\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\n\t\n</form>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "AA",
+    "Criterio": "1.4.3",
+    "Descricao": "TESTS_RESULTS.color_02_b.p",
+    "Numero de ocorrencias": 5,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "Element has contrast ratio higher than minimum.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<label class=\"topo\">Login:</label>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > label:nth-child(1)"
+        },
+        {
+          "htmlCode": "<label>Senha:</label>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > label:nth-child(3)"
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/login/recuperarSenha.html\" class=\"linkInicial\" title=\"Esqueceu sua senha? Clique aqui.\">\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/cadastrotemp/cadastrarTemp.html\" class=\"linkInicial\" title=\"Faça seu cadastro, clique aqui.\">\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(3)"
+        },
+        {
+          "htmlCode": "<div id=\"rodape\">\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t</div>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(2)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "1.3.1",
+    "Descricao": "Encontrei {{value}} elemento obsoleto usado para controlar a apresentação visual.",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "The webpage uses the element center to control the visual content presentation.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<center>\n\t\t\t\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n        \n\n\t\n\t\n\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\n\t\n\n\n\n\n\n\n\t\t</center>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "3.1.1",
+    "Descricao": "Constatei que o atributo {{value}} está faltando.",
+    "Numero de ocorrencias": 1,
+    "Valor": "lang",
+    "Pontuação": "5,4",
+    "Elementos": ""
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "2.4.2",
+    "Descricao": "Encontrei um título na página e ele me parece correto.",
+    "Numero de ocorrencias": 1,
+    "Valor": "SBE | Sistema de Bilhetagem Eletrônica Dataprom | 4.6.3",
+    "Pontuação": "5,4",
+    "Elementos": ""
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "1.3.1",
+    "Descricao": "Identifiquei {{value}} cabeçalhos de nível 1. Devia haver um.",
+    "Numero de ocorrencias": 0,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": ""
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "4.1.2",
+    "Descricao": "Constatei que todos os elementos com um papel semântico que confere aos seus descendentes um papel decorativo, não têm descendentes focáveis",
+    "Numero de ocorrencias": 2,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "The element doesn't have descendants in the flat tree that are part of sequential focus navigation.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<input type=\"image\" title=\"Entrar\" class=\"botaoSubmit\" src=\"/sbe-web/especifico/imagens/btn_login.png\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(2) > input:nth-child(1)"
+        },
+        {
+          "htmlCode": "<img src=\"/sbe-web/comum/imagens/datapromlogotransparentebranca.png\">",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(3) > a:nth-child(1) > img:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "4.1.1",
+    "Descricao": "Encontrei nesta página {{value}} atributo id repetido.",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "Several elements have the same `id` attribute.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<form id=\"login\" name=\"entrar\" onsubmit=\"javascript:preencherResolucao();\" action=\"/sbe-web/login/login.html\" method=\"post\">\n\t\n\t\n\t\n\t\t\n\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\n\t\n</form>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1)"
+        },
+        {
+          "htmlCode": "<div id=\"login\">\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t</div>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "4.1.2 2.4.4 2.4.9",
+    "Descricao": "Verifiquei que todos os links têm nome acessível.",
+    "Numero de ocorrencias": 3,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "The test target has an accessible name.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<a href=\"/sbe-web/login/recuperarSenha.html\" class=\"linkInicial\" title=\"Esqueceu sua senha? Clique aqui.\">\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "Esqueceu sua senha? Clique aqui."
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/cadastrotemp/cadastrarTemp.html\" class=\"linkInicial\" title=\"Faça seu cadastro, clique aqui.\">\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(3)",
+          "accessibleName": "Faça seu cadastro, clique aqui."
+        },
+        {
+          "htmlCode": "<a href=\"http://www.dataprom.com\" target=\"_blank\" title=\"Dataprom - Produzindo tecnologia e qualidade de vida\"></a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "Dataprom - Produzindo tecnologia e qualidade de vida"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Aviso",
+    "Nivel de Conformidade": "AAA",
+    "Criterio": "1.4.6",
+    "Descricao": "Verifiquei que todas as combinações de cor têm uma relação de contraste superior ao sugerido pelas WCAG, ou seja 4,5 para 1 para texto com letra grande e 7 para 1 para texto com letra normal.",
+    "Numero de ocorrencias": 5,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "Element has contrast ratio higher than minimum.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<label class=\"topo\">Login:</label>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > label:nth-child(1)"
+        },
+        {
+          "htmlCode": "<label>Senha:</label>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1) > label:nth-child(3)"
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/login/recuperarSenha.html\" class=\"linkInicial\" title=\"Esqueceu sua senha? Clique aqui.\">\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"/sbe-web/cadastrotemp/cadastrarTemp.html\" class=\"linkInicial\" title=\"Faça seu cadastro, clique aqui.\">\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t</a>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(3)"
+        },
+        {
+          "htmlCode": "<div id=\"rodape\">\n                \n    \t\t\tAv. Rui Barbosa, 15 - CEP: 12209-000 - São José dos Campos - SP -\nTelefone: 0800 772 7730 / (012) 3923-5780\n\t\t\t</div>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(2)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "AA",
+    "Criterio": "1.3.1",
+    "Descricao": "Verifiquei que todos os elementos li estão contidos dentro de uma lista.",
+    "Numero de ocorrencias": 3,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "Listitem is used semantically",
+      "elementosHtml": [
+        {
+          "htmlCode": "<li class=\"primeira\">\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t</li>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(1)"
+        },
+        {
+          "htmlCode": "<li class=\"meio\">\n\t\t\t\t\t\t\n\t\t\t\t\t</li>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(2)"
+        },
+        {
+          "htmlCode": "<li class=\"ultima\">\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t</li>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1) > li:nth-child(3)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "11/11/2026 21:11",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "AA",
+    "Criterio": "1.3.1",
+    "Descricao": "Verifiquei que todas as listas só contêm itens de lista.",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "5,4",
+    "Elementos": {
+      "descricao": "List is used correctly",
+      "elementosHtml": [
+        {
+          "htmlCode": "<ul>\n\t\t\t\t\t\n\t\t\t\t\t\tLogin:\n\t\t\t\t\t\t\n\t\t\t\t\t\tSenha:\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tEsqueceu sua senha? Clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\tFaça seu cadastro, clique aqui.\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t</ul>",
+          "pointer": "html > body:nth-child(2) > center:nth-child(1) > form:nth-child(1) > div:nth-child(3) > div:nth-child(2) > div:nth-child(1) > ul:nth-child(1)"
+        }
+      ]
+    }
+  }
+]

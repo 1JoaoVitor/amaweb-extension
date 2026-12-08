@@ -117,27 +117,52 @@ function renderizarCardResultado(item, index, tab) {
   
   const painelDetalhes = document.createElement('div');
   painelDetalhes.className = 'am-card-details';
-  
+
+  // --- Abas WCAG / ABNT ---
+  const abntRelacionados = Array.isArray(item.AbntRelacionados) ? item.AbntRelacionados : [];
+  const temAbnt = abntRelacionados.length > 0;
+
+  const abasNav = document.createElement('div');
+  abasNav.className = 'am-details-tabs';
+
+  const tabWcag = document.createElement('button');
+  tabWcag.className = 'am-details-tab active';
+  tabWcag.type = 'button';
+  tabWcag.textContent = 'Conforme WCAG';
+
+  const tabAbnt = document.createElement('button');
+  tabAbnt.className = 'am-details-tab';
+  tabAbnt.type = 'button';
+  tabAbnt.textContent = 'Conforme ABNT 17225';
+  if (!temAbnt) tabAbnt.disabled = true;
+
+  abasNav.append(tabWcag, tabAbnt);
+  painelDetalhes.appendChild(abasNav);
+
+  // --- Painel WCAG ---
+  const painelWcag = document.createElement('div');
+  painelWcag.className = 'am-details-pane';
+
   const criteriosText = document.createElement('p');
   criteriosText.className = 'am-details-criteria';
   criteriosText.textContent = `Critérios: ${item.CriteriosRelacionados || 'N/A'} (Nível ${item['Nivel de Conformidade'] || 'A'})`;
-  painelDetalhes.appendChild(criteriosText);
+  painelWcag.appendChild(criteriosText);
 
-  if (item.Referencia && typeof item.Referencia === 'string' && item.Referencia.startsWith('http')) {
-    const linkRef = document.createElement('a');
-    linkRef.href = item.Referencia;
-    linkRef.target = '_blank';
-    linkRef.rel = 'noopener noreferrer';
-    linkRef.className = 'am-details-link';
-    linkRef.textContent = 'Ler documentação oficial';
-    painelDetalhes.appendChild(linkRef);
+  // Referência da técnica exibida como texto. O link direto foi removido
+  // temporariamente: o código de referência (ex.: H37, F65 ou id ACT) não mapeia
+  // de forma confiável para uma URL única das técnicas WCAG, gerando links quebrados.
+  if (item.Referencia && typeof item.Referencia === 'string') {
+    const refTexto = document.createElement('p');
+    refTexto.className = 'am-details-criteria';
+    refTexto.textContent = `Técnica de referência: ${item.Referencia}`;
+    painelWcag.appendChild(refTexto);
   }
 
   if (ponteiros.length > 0) {
     const tituloSeletores = document.createElement('p');
     tituloSeletores.className = 'am-details-selectors-title';
     tituloSeletores.textContent = 'Seletores afetados:';
-    painelDetalhes.appendChild(tituloSeletores);
+    painelWcag.appendChild(tituloSeletores);
 
     const listaSeletores = document.createElement('ul');
     listaSeletores.className = 'am-details-list';
@@ -146,8 +171,94 @@ function renderizarCardResultado(item, index, tab) {
       li.textContent = p;
       listaSeletores.appendChild(li);
     });
-    painelDetalhes.appendChild(listaSeletores);
+    painelWcag.appendChild(listaSeletores);
   }
+
+  painelDetalhes.appendChild(painelWcag);
+
+  // --- Painel ABNT ---
+  const painelAbnt = document.createElement('div');
+  painelAbnt.className = 'am-details-pane hidden';
+
+  if (temAbnt) {
+    // Separar diretos e complementares
+    const diretos = abntRelacionados.filter(r => r.reference === 'direct');
+    const complementares = abntRelacionados.filter(r => r.reference === 'complementary');
+
+    const renderGrupo = (lista, labelReferencia) => {
+      if (lista.length === 0) return;
+
+      // Agrupar por type (Requisito / Recomendação)
+      const grupos = {};
+      lista.forEach(r => {
+        if (!grupos[r.type]) grupos[r.type] = [];
+        grupos[r.type].push(r);
+      });
+
+      const wrapperGrupo = document.createElement('div');
+      wrapperGrupo.className = 'am-abnt-grupo';
+
+      const badgeRef = document.createElement('span');
+      badgeRef.className = `am-abnt-badge ${labelReferencia === 'direct' ? 'direct' : 'complementary'}`;
+      badgeRef.textContent = labelReferencia === 'direct' ? 'Referência Direta' : 'Referência Complementar';
+      wrapperGrupo.appendChild(badgeRef);
+
+      for (const [tipo, itens] of Object.entries(grupos)) {
+        const secaoTipo = document.createElement('div');
+        secaoTipo.className = 'am-abnt-tipo';
+
+        const labelTipo = document.createElement('span');
+        labelTipo.className = `am-abnt-tipo-label ${tipo === 'Requisito' ? 'requisito' : 'recomendacao'}`;
+        labelTipo.textContent = tipo === 'Requisito' ? 'Requisitos' : 'Recomendações';
+        secaoTipo.appendChild(labelTipo);
+
+        const listaItens = document.createElement('ul');
+        listaItens.className = 'am-abnt-lista';
+        itens.forEach(r => {
+          const li = document.createElement('li');
+          li.className = 'am-abnt-item';
+          const idSpan = document.createElement('span');
+          idSpan.className = 'am-abnt-id';
+          idSpan.textContent = r.id;
+          const titleSpan = document.createElement('span');
+          titleSpan.textContent = r.title;
+          li.append(idSpan, ' ', titleSpan);
+          listaItens.appendChild(li);
+        });
+        secaoTipo.appendChild(listaItens);
+        wrapperGrupo.appendChild(secaoTipo);
+      }
+
+      painelAbnt.appendChild(wrapperGrupo);
+    };
+
+    renderGrupo(diretos, 'direct');
+    renderGrupo(complementares, 'complementary');
+    // Link direto para a norma removido temporariamente: apontava para uma página
+    // genérica, não para o critério específico. Os IDs e títulos ABNT seguem exibidos.
+  } else {
+    const semAbnt = document.createElement('p');
+    semAbnt.className = 'am-abnt-vazio';
+    semAbnt.textContent = 'Esta regra não possui critérios ABNT NBR 17225 associados.';
+    painelAbnt.appendChild(semAbnt);
+  }
+
+  painelDetalhes.appendChild(painelAbnt);
+
+  // Lógica de troca de abas
+  tabWcag.addEventListener('click', () => {
+    tabWcag.classList.add('active');
+    tabAbnt.classList.remove('active');
+    painelWcag.classList.remove('hidden');
+    painelAbnt.classList.add('hidden');
+  });
+  tabAbnt.addEventListener('click', () => {
+    if (tabAbnt.disabled) return;
+    tabAbnt.classList.add('active');
+    tabWcag.classList.remove('active');
+    painelAbnt.classList.remove('hidden');
+    painelWcag.classList.add('hidden');
+  });
 
   btnExpandir.addEventListener('click', () => {
     card.classList.toggle('expandido');
@@ -427,7 +538,7 @@ export function atualizarEstatisticas(dados, modo = 'elementos') {
 
     if (cat) {
       const nivel = (item['Nivel de Conformidade'] || 'A').trim().toUpperCase();
-      const nomeRegra = item.Criterio || item.Regra || 'Regra Desconhecida';
+      const nomeRegra = item.Regra || item.Criterio || 'Regra Desconhecida';
       
       if (modo === 'elementos') {
         const ocorrencias = parseInt(item['Numero de ocorrencias']) || 1;

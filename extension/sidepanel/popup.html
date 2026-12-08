@@ -2,12 +2,13 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
+  <title>AMAWeb Avaliador</title>
   <link rel="stylesheet" href="sidepanel.css">
 </head>
 <body>
   <main class="container">
     <header class="header">
-      <h3>AMAWeb Avaliador</h3>
+      <h1>AMAWeb Avaliador</h1>
     </header>
 
     <nav class="tabs-container" aria-label="Visualização dos resultados">
@@ -27,7 +28,7 @@
 
       <section class="privacy-notice" role="alert" aria-labelledby="privacy-notice-title">
         <div class="privacy-notice-header">
-          <h4 id="privacy-notice-title">Antes de avaliar</h4>
+          <h2 id="privacy-notice-title">Antes de avaliar</h2>
           <button id="fechar-aviso-privacidade" class="privacy-notice-close" type="button" aria-label="Fechar aviso e não mostrar novamente" hidden>×</button>
         </div>
         <p>O HTML da página atual será enviado ao servidor AMAWeb para análise. Evite avaliar páginas com informações sensíveis.</p>
@@ -41,26 +42,26 @@
         <div class="options-row">
           <label for="toggle-contagem" class="options-label">
             Mostrar total de elementos no gráfico
-            <span>Desative para contar por regras</span>
+            <span>Ative para contar por elementos</span>
           </label>
-          <label class="am-switch">
-            <input type="checkbox" id="toggle-contagem" checked>
+          <span class="am-switch">
+            <input type="checkbox" id="toggle-contagem">
             <span class="am-slider"></span>
-          </label>
+          </span>
         </div>
       </div>
 
       <div id="loading-panel" class="loading-panel" role="status" aria-live="polite">
         <div class="spinner" aria-hidden="true"></div>
-        <h3 class="loading-title">Avaliando Acessibilidade...</h3>
+        <h2 class="loading-title">Avaliando Acessibilidade...</h2>
         <p class="loading-description">O AMAWeb está analisando a estrutura desta página. Isso pode levar alguns segundos dependendo do tamanho do site.</p>
       </div>
 
       <section id="error-panel" class="error-panel" role="alert" aria-live="assertive">
-        <h4 class="error-title">
+        <h2 class="error-title">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
           Erro na Avaliação
-        </h4>
+        </h2>
         <p id="error-message" class="error-message"></p>
       </section>
 
@@ -100,24 +101,24 @@
 
     <section id="view-detalhes" class="tab-content">
       <div class="am-filtros-container">
-        <select id="filtro-tipo" class="am-select">
+        <select id="filtro-tipo" class="am-select" aria-label="Filtrar por tipo de problema">
           <option value="todos">Todos os problemas</option>
           <option value="error">Apenas Erros</option>
           <option value="warning">Apenas Avisos</option>
         </select>
-        <select id="filtro-nivel" class="am-select">
+        <select id="filtro-nivel" class="am-select" aria-label="Filtrar por nível de conformidade">
           <option value="todos">Todos os Níveis</option>
           <option value="A">Nível A</option>
           <option value="AA">Nível AA</option>
           <option value="AAA">Nível AAA</option>
         </select>
-        <select id="ordenacao" class="am-select">
+        <select id="ordenacao" class="am-select" aria-label="Ordenar a lista de problemas">
           <option value="padrao">Ordem Padrão</option>
           <option value="ocorrencias-desc">Mais ocorrências</option>
           <option value="ocorrencias-asc">Menos ocorrências</option>
         </select>
 
-        <select id="filtro-visibilidade" class="am-select">
+        <select id="filtro-visibilidade" class="am-select" aria-label="Filtrar por visibilidade do elemento">
           <option value="todos">Qualquer visibilidade</option>
           <option value="visiveis">Apenas itens visíveis</option>
           <option value="ocultos">Apenas itens ocultos</option>
@@ -132,8 +133,9 @@
 
     <section id="view-foco" class="tab-content">
       <section class="focus-order-panel" aria-labelledby="focus-order-title">
-        <h3 id="focus-order-title">Ordem de Foco</h3>
-        <p class="focus-order-description">Numere os elementos focáveis visíveis da página e clique em um marcador para mover o foco até ele.</p>
+        <h2 id="focus-order-title">Ordem de Foco</h2>
+        <p class="focus-order-description">Enumera os elementos focáveis visíveis da página e permite clicar nos itens para mover o foco até ele.</p>
+        <p class="focus-order-hint">Para avaliar o indicador de foco visível, clique nos marcadores sobre a página: o elemento recebe o foco real e exibe o próprio indicador.</p>
         <button id="btn-alternar-ordem-foco" class="btn-solid" type="button">Ativar Ordem de Foco</button>
         <p class="focus-order-status" id="focus-order-status" role="status" aria-live="polite">Modo desativado.</p>
         <div id="focus-order-list" class="focus-order-list" hidden aria-label="Elementos focáveis"></div>

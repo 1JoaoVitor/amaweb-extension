@@ -67,6 +67,32 @@ test('adapta resultados e aplica pluralização', () => {
   assert.equal(item['Nivel de Conformidade'], 'A');
 });
 
+test('usa a classificação única do catálogo quando o verdict não tem variante direta', () => {
+  const [item] = adaptarJsonAmaWeb({ lang: [{ verdict: 'passed', elements: [] }] }, '85', translations);
+
+  assert.equal(item.Regra, 'lang_01');
+  assert.equal(item['Tipo de erro'], 'Aviso');
+});
+
+test('inclui práticas globais que não aparecem em nodes', () => {
+  const [item] = adaptarJsonAmaWeb({}, '85', translations, { layout_01a: '10@22' });
+
+  assert.equal(item.Regra, 'layout_01a');
+  assert.equal(item['Tipo de erro'], 'Sucesso');
+  assert.equal(item['Nivel de Conformidade'], 'A');
+});
+
+test('ignora nodes que não fazem parte das práticas globais', () => {
+  const itens = adaptarJsonAmaWeb(
+    { lang: [{ verdict: 'passed', elements: [] }] },
+    '85',
+    translations,
+    { layout_01a: '10@22' }
+  );
+
+  assert.deepEqual(itens.map(item => item.Regra), ['layout_01a']);
+});
+
 test('gera JSON formatado e válido', () => {
   const json = generateJsonReport([{ Criterio: '1.1.1', Valor: 1 }]);
 
@@ -115,20 +141,17 @@ test('mantém dados no cache em memória e sessão', async () => {
   assert.equal(storage.value['7'].scoreGeral, '100');
 });
 
-test('sanitiza campos sensíveis sem remover conteúdo textual ou overlays', () => {
+test('preserva o DOM da página e remove apenas overlays da extensão', () => {
   const source = readFileSync(new URL('../extension/content/dom-capture.js', import.meta.url), 'utf8');
 
   function executarCaptura(sanitizar) {
-    const input = { value: 'segredo', removeAttribute() { this.value = ''; } };
-    const option = { removeAttribute() { this.selected = false; } };
-    const select = { selectedIndex: 0, querySelectorAll() { return [option]; } };
+    const input = { value: 'segredo' };
+    const select = { selectedIndex: 0 };
     const textarea = { textContent: 'mensagem preservada' };
     const overlay = { removido: false, remove() { this.removido = true; } };
     const clone = {
       querySelectorAll(selector) {
         if (selector.includes('[id^="amaweb-"]')) return [overlay];
-        if (selector === 'input') return [input];
-        if (selector === 'select') return [select];
         return [];
       },
       get outerHTML() {
@@ -151,9 +174,9 @@ test('sanitiza campos sensíveis sem remover conteúdo textual ou overlays', () 
   }
 
   assert.deepEqual(executarCaptura(true), {
-    input: '',
+    input: 'segredo',
     textarea: 'mensagem preservada',
-    selectedIndex: -1,
+    selectedIndex: 0,
     overlay: true
   });
   assert.deepEqual(executarCaptura(false), {

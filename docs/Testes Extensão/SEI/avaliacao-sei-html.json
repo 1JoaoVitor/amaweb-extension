@@ -1,0 +1,1427 @@
+[
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "1.1.1",
+    "Descricao": "Constatei que todas as imagens da página têm o necessário equivalente alternativo em texto.",
+    "Numero de ocorrencias": 3,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "The test target has an accessible name.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<img src=\"/infra_css/imagens/usuario.gif\" title=\"Usuario de Teste\" alt=\"Usuario de Teste\" class=\"infraImg\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > a:nth-child(1) > img:nth-child(1)",
+          "accessibleName": "Usuario de Teste"
+        },
+        {
+          "htmlCode": "<img src=\"/infra_css/imagens/sair.gif\" title=\"Sair do Sistema\" alt=\"Sair do Sistema\" class=\"infraImg\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > a:nth-child(1) > img:nth-child(1)",
+          "accessibleName": "Sair do Sistema"
+        },
+        {
+          "htmlCode": "<img src=\"imagens/sei_logo_azul_celeste.jpg\" title=\"Sistema Eletrônico de Informações\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > img:nth-child(1)",
+          "accessibleName": "Sistema Eletrônico de Informações"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Aviso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "2.4.1",
+    "Descricao": "Constatei que a primeira hiperligação da página não permite saltar diretamente para a área do conteúdo principal.",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "The first focusable control on the Web page is not a link.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<a id=\"lnkInfraMenuSistema\" target=\"_self\" onclick=\"infraMenuSistemaEsquema();\" title=\"Ocultar Menu do Sistema\" tabindex=\"51\" style=\"font-size:1.3em;padding-right:.4em;\">Menu</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > a:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "1.3.1",
+    "Descricao": "Constatei que esta página não tem cabeçalho",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "This page doesn't use headings.",
+      "elementosHtml": []
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "3.2.2",
+    "Descricao": "Identifiquei {{value}} formulário sem o botão para submeter os dados ao servidor.",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "Form tag doesn't contain any of the following elements input[type~='submit image'], button[type='submit'].",
+      "elementosHtml": [
+        {
+          "htmlCode": "<form id=\"frmUsuarioExternoControle\" method=\"post\" action=\"controlador_externo.php?acao=usuario_externo_controle_acessos&amp;acao_origem=usuario_externo_controle_acessos&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">\n\n\n\n\n\n\n\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\tLista de Acessos Externos (11 registros): \n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  \n\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  Processo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tDocumento\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tTipo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tLiberação\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tValidade\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tAções\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t00000.000000/0000-003706299Declaração26/10/2026&nbsp;00000.000000/0000-003643231Declaração25/09/2026&nbsp;00000.000000/0000-00&nbsp;&nbsp;07/09/202614/08/2126&nbsp;00000.000000/0000-00&nbsp;&nbsp;06/09/202613/08/2126&nbsp;00000.000000/0000-003237568ATA DE COLAÇÃO DE GRAU26/02/2026&nbsp;00000.000000/0000-003063897Declaração07/11/2025&nbsp;00000.000000/0000-003051077Declaração31/10/2025&nbsp;00000.000000/0000-002991755Declaração30/09/2025&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;14/08/202521/07/2125&nbsp;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n</form>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "AA",
+    "Criterio": "1.4.3",
+    "Descricao": "TESTS_RESULTS.color_02_b.p",
+    "Numero de ocorrencias": 60,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "Element has contrast ratio higher than minimum.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<label>UNIVERSIDADE FEDERAL DE SÃO PAULO</label>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(1) > label:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraMenuSistema\" target=\"_self\" onclick=\"infraMenuSistemaEsquema();\" title=\"Ocultar Menu do Sistema\" tabindex=\"51\" style=\"font-size:1.3em;padding-right:.4em;\">Menu</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<span class=\"infraTituloLogoSistema\">PRODUÇÃO</span>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > span:nth-child(2)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraBarraLocalizacao\" class=\"infraBarraLocalizacao\">Controle de Acessos Externos</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1)"
+        },
+        {
+          "htmlCode": "<caption class=\"infraCaption\">Lista de Acessos Externos (11 registros):</caption>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > caption:nth-child(1)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"20%\">Processo</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(2)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"20%\">Documento</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(3)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\">Tipo</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(4)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"15%\">Liberação</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(5)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"15%\">Validade</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(6)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"10%\">Ações</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(7)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1003\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3706299</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">26/10/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1005\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3643231</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">25/09/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">07/09/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">14/08/2126</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">06/09/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">13/08/2126</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);alert('Sem acesso à íntegra do processo.');\" alt=\"COLAÇÃO DE GRAU ORDINÁRIA\" title=\"COLAÇÃO DE GRAU ORDINÁRIA\" class=\"ancoraPadraoPreta\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1009\" class=\"ancoraPadraoAzul\" alt=\"ATA DE COLAÇÃO DE GRAU\" title=\"ATA DE COLAÇÃO DE GRAU\">3237568</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">ATA DE COLAÇÃO DE GRAU</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">26/02/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1011\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3063897</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">07/11/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" title=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1013\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3051077</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">31/10/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1015\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">2991755</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">30/09/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">22/09/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">29/08/2125</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">22/09/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">29/08/2125</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" title=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">14/08/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">21/07/2125</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"controlador_externo.php?acao=usuario_externo_controle_acessos&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Controle de Acessos Externos</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"controlador_externo.php?acao=usuario_externo_alterar_senha&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Alterar Senha</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"#\" class=\"has-submenu\">+Peticionamento</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<span class=\"sub-arrow\">+</span>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1) > span:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_usu_ext_iniciar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Processo Novo</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > ul:nth-child(2) > li:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_intercorrente_usu_ext_cadastrar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Intercorrente</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > ul:nth-child(2) > li:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_usu_ext_recibo_listar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Recibos Eletrônicos de Protocolo</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(4) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_intimacao_usu_ext_listar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Intimações Eletrônicas</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(5) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_pagina_conteudo_externo&amp;id_md_pet_usu_externo_menu=1&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Orientações para Graduação</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(6) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&amp;acao_origem_externa=protocolo_pesquisar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\" target=\"_blank\">Pesquisa PÃºblica</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(7) > a:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Aviso",
+    "Nivel de Conformidade": "AA",
+    "Criterio": "1.4.3 1.4.6 1.4.8",
+    "Descricao": "Identifiquei {{value}} regras de CSS em que não se especifica a cor da letra ou a cor do fundo.",
+    "Numero de ocorrencias": 40,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "The test target has a author defined background property but not a color css property.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<caption class=\"infraCaption\">Lista de Acessos Externos (11 registros):</caption>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > caption:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1003\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3706299</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">26/10/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1005\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3643231</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">25/09/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">07/09/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">14/08/2126</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">06/09/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">13/08/2126</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);alert('Sem acesso à íntegra do processo.');\" alt=\"COLAÇÃO DE GRAU ORDINÁRIA\" title=\"COLAÇÃO DE GRAU ORDINÁRIA\" class=\"ancoraPadraoPreta\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1009\" class=\"ancoraPadraoAzul\" alt=\"ATA DE COLAÇÃO DE GRAU\" title=\"ATA DE COLAÇÃO DE GRAU\">3237568</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">ATA DE COLAÇÃO DE GRAU</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">26/02/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1011\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3063897</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">07/11/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" title=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1013\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3051077</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">31/10/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1015\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">2991755</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">30/09/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">22/09/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">29/08/2125</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">22/09/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">29/08/2125</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" title=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">14/08/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">21/07/2125</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(6)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "2.1.1 2.1.3",
+    "Descricao": "Identifiquei {{value}} caso em que não se faz uso de manipuladores de eventos redundantes.",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "The mouse event attribute doesn't have a keyboard equivalent.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<a id=\"lnkInfraMenuSistema\" target=\"_self\" onclick=\"infraMenuSistemaEsquema();\" title=\"Ocultar Menu do Sistema\" tabindex=\"51\" style=\"font-size:1.3em;padding-right:.4em;\">Menu</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > a:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "1.3.1",
+    "Descricao": "Constatei que não há elementos obsoletos usados para controle visual da apresentação.",
+    "Numero de ocorrencias": 1,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": ""
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Aviso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "3.1.1",
+    "Descricao": "Verifiquei que o idioma principal da página está marcado como \"{{value}}\".",
+    "Numero de ocorrencias": 1,
+    "Valor": "pt-br",
+    "Pontuação": "7,8",
+    "Elementos": ""
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "2.4.2",
+    "Descricao": "Encontrei um título na página e ele me parece correto.",
+    "Numero de ocorrencias": 1,
+    "Valor": "SEI - Controle de Acessos Externos",
+    "Pontuação": "7,8",
+    "Elementos": ""
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Erro",
+    "Nivel de Conformidade": "A",
+    "Criterio": "1.3.1",
+    "Descricao": "Identifiquei {{value}} cabeçalhos de nível 1. Devia haver um.",
+    "Numero de ocorrencias": 0,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": ""
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "4.1.2",
+    "Descricao": "Constatei que todos os elementos com um papel semântico que confere aos seus descendentes um papel decorativo, não têm descendentes focáveis",
+    "Numero de ocorrencias": 15,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "The element doesn't have descendants in the flat tree that are part of sequential focus navigation.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<img src=\"/infra_css/imagens/usuario.gif\" title=\"Usuario de Teste\" alt=\"Usuario de Teste\" class=\"infraImg\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > a:nth-child(1) > img:nth-child(1)"
+        },
+        {
+          "htmlCode": "<img src=\"/infra_css/imagens/sair.gif\" title=\"Sair do Sistema\" alt=\"Sair do Sistema\" class=\"infraImg\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > a:nth-child(1) > img:nth-child(1)"
+        },
+        {
+          "htmlCode": "<img src=\"imagens/sei_logo_azul_celeste.jpg\" title=\"Sistema Eletrônico de Informações\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > img:nth-child(1)"
+        },
+        {
+          "htmlCode": "<img src=\"/infra_css/imagens/check.gif\" id=\"imgInfraCheck\" title=\"Selecionar Tudo\" alt=\"Selecionar Tudo\" class=\"infraImg\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(1) > a:nth-child(2) > img:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem0\" name=\"chkInfraItem0\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"355728\" title=\"355728\" tabindex=\"1002\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem1\" name=\"chkInfraItem1\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"349010\" title=\"349010\" tabindex=\"1004\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem2\" name=\"chkInfraItem2\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"341243\" title=\"341243\" tabindex=\"1006\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem3\" name=\"chkInfraItem3\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"341107\" title=\"341107\" tabindex=\"1007\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem4\" name=\"chkInfraItem4\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"298986\" title=\"298986\" tabindex=\"1008\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem5\" name=\"chkInfraItem5\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"278913\" title=\"278913\" tabindex=\"1010\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem6\" name=\"chkInfraItem6\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"277754\" title=\"277754\" tabindex=\"1012\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem7\" name=\"chkInfraItem7\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"271858\" title=\"271858\" tabindex=\"1014\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem8\" name=\"chkInfraItem8\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"267819\" title=\"267819\" tabindex=\"1016\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem9\" name=\"chkInfraItem9\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"267810\" title=\"267810\" tabindex=\"1017\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem10\" name=\"chkInfraItem10\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"256891\" title=\"256891\" tabindex=\"1018\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(1) > input:nth-child(2)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "4.1.1",
+    "Descricao": "Constatei que nesta página não há atributos id repetidos.",
+    "Numero de ocorrencias": 56,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "The test target has a unique `id` attribute.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<style id=\"css-ddslick\" type=\"text/css\">.dd-select{ border-radius:2px; border:solid 1px #ccc; position:relative; cursor:pointer;}.dd-desc { color:#aaa; display:block; overflow: hidden; font-weight:normal; line-height: 1.4em; }.dd-selected{ overflow:hidden; display:block; padding:10px; font-weight:bold;}.dd-pointer{ width:0; height:0; position:absolute; right:10px; top:50%; margin-top:-3px;}.dd-pointer-down{ border:solid 5px transparent; border-top:solid 5px #000; }.dd-pointer-up{border:solid 5px transparent !important; border-bottom:solid 5px #000 !important; margin-top:-8px;}.dd-options{ border:solid 1px #ccc; border-top:none; list-style:none; box-shadow:0px 1px 5px #ddd; display:none; position:absolute; z-index:2000; margin:0; padding:0;background:#fff; overflow:auto;}.dd-option{ padding:10px; display:block; border-bottom:solid 1px #ddd; overflow:hidden; text-decoration:none; color:#333; cursor:pointer;-webkit-transition: all 0.25s ease-in-out; -moz-transition: all 0.25s ease-in-out;-o-transition: all 0.25s ease-in-out;-ms-transition: all 0.25s ease-in-out; }.dd-options > li:last-child > .dd-option{ border-bottom:none;}.dd-option:hover{ background:#f3f3f3; color:#000;}.dd-selected-description-truncated { text-overflow: ellipsis; white-space:nowrap; }.dd-option-selected { background:#f6f6f6; }.dd-option-image, .dd-selected-image { vertical-align:middle; float:left; margin-right:5px; max-width:64px;}.dd-image-right { float:right; margin-right:15px; margin-left:5px;}.dd-container{ position:relative;}​ .dd-selected-text { font-weight:bold}​</style>",
+          "pointer": "html > head:nth-child(1) > style:nth-child(29)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraAreaGlobal\" class=\"infraAreaGlobal\">\n\nUNIVERSIDADE FEDERAL DE SÃO PAULO\n\n\n\n&nbsp;Menu\n&nbsp;\n&nbsp;\n\n\nPRODUÇÃO\n\n\n\n\nControle de Acessos Externos\n\n\n\n\n\n\n\n\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\tLista de Acessos Externos (11 registros): \n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  \n\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  Processo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tDocumento\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tTipo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tLiberação\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tValidade\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tAções\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t00000.000000/0000-003706299Declaração26/10/2026&nbsp;00000.000000/0000-003643231Declaração25/09/2026&nbsp;00000.000000/0000-00&nbsp;&nbsp;07/09/202614/08/2126&nbsp;00000.000000/0000-00&nbsp;&nbsp;06/09/202613/08/2126&nbsp;00000.000000/0000-003237568ATA DE COLAÇÃO DE GRAU26/02/2026&nbsp;00000.000000/0000-003063897Declaração07/11/2025&nbsp;00000.000000/0000-003051077Declaração31/10/2025&nbsp;00000.000000/0000-002991755Declaração30/09/2025&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;14/08/202521/07/2125&nbsp;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nControle de Acessos Externos\nAlterar Senha\n+Peticionamento\n\nProcesso Novo\nIntercorrente\n\n\nRecibos Eletrônicos de Protocolo\nIntimações Eletrônicas\nOrientações para Graduação\nPesquisa PÃºblica\n\n\n\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraBarraSuperior\" class=\"infraBarraSuperior\">\nUNIVERSIDADE FEDERAL DE SÃO PAULO\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(1)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraBarraSistema\" class=\"infraBarraSistema\">\n\n&nbsp;Menu\n&nbsp;\n&nbsp;\n\n\nPRODUÇÃO\n\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraBarraSistemaD\" class=\"infraBarraSistemaD\">\n&nbsp;Menu\n&nbsp;\n&nbsp;\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraMenuSistema\" target=\"_self\" onclick=\"infraMenuSistemaEsquema();\" title=\"Ocultar Menu do Sistema\" tabindex=\"51\" style=\"font-size:1.3em;padding-right:.4em;\">Menu</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkUsuarioSistema\" title=\"Usuario de Teste\" tabindex=\"52\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkSairSistema\" href=\"controlador_externo.php?acao=usuario_externo_sair&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\" title=\"Sair do Sistema\" tabindex=\"53\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraBarraSistemaE\" class=\"infraBarraSistemaE\">\nPRODUÇÃO\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraAreaTela\" class=\"infraAreaTela\" style=\"height: 651px;\">\n\nControle de Acessos Externos\n\n\n\n\n\n\n\n\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\tLista de Acessos Externos (11 registros): \n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  \n\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  Processo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tDocumento\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tTipo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tLiberação\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tValidade\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tAções\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t00000.000000/0000-003706299Declaração26/10/2026&nbsp;00000.000000/0000-003643231Declaração25/09/2026&nbsp;00000.000000/0000-00&nbsp;&nbsp;07/09/202614/08/2126&nbsp;00000.000000/0000-00&nbsp;&nbsp;06/09/202613/08/2126&nbsp;00000.000000/0000-003237568ATA DE COLAÇÃO DE GRAU26/02/2026&nbsp;00000.000000/0000-003063897Declaração07/11/2025&nbsp;00000.000000/0000-003051077Declaração31/10/2025&nbsp;00000.000000/0000-002991755Declaração30/09/2025&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;14/08/202521/07/2125&nbsp;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nControle de Acessos Externos\nAlterar Senha\n+Peticionamento\n\nProcesso Novo\nIntercorrente\n\n\nRecibos Eletrônicos de Protocolo\nIntimações Eletrônicas\nOrientações para Graduação\nPesquisa PÃºblica\n\n\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraAreaTelaD\" class=\"infraAreaTelaD\">\nControle de Acessos Externos\n\n\n\n\n\n\n\n\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\tLista de Acessos Externos (11 registros): \n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  \n\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  Processo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tDocumento\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tTipo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tLiberação\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tValidade\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tAções\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t00000.000000/0000-003706299Declaração26/10/2026&nbsp;00000.000000/0000-003643231Declaração25/09/2026&nbsp;00000.000000/0000-00&nbsp;&nbsp;07/09/202614/08/2126&nbsp;00000.000000/0000-00&nbsp;&nbsp;06/09/202613/08/2126&nbsp;00000.000000/0000-003237568ATA DE COLAÇÃO DE GRAU26/02/2026&nbsp;00000.000000/0000-003063897Declaração07/11/2025&nbsp;00000.000000/0000-003051077Declaração31/10/2025&nbsp;00000.000000/0000-002991755Declaração30/09/2025&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;14/08/202521/07/2125&nbsp;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraBarraLocalizacao\" class=\"infraBarraLocalizacao\">Controle de Acessos Externos</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1)"
+        },
+        {
+          "htmlCode": "<form id=\"frmUsuarioExternoControle\" method=\"post\" action=\"controlador_externo.php?acao=usuario_externo_controle_acessos&amp;acao_origem=usuario_externo_controle_acessos&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">\n\n\n\n\n\n\n\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\tLista de Acessos Externos (11 registros): \n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  \n\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  Processo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tDocumento\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tTipo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tLiberação\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tValidade\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tAções\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t00000.000000/0000-003706299Declaração26/10/2026&nbsp;00000.000000/0000-003643231Declaração25/09/2026&nbsp;00000.000000/0000-00&nbsp;&nbsp;07/09/202614/08/2126&nbsp;00000.000000/0000-00&nbsp;&nbsp;06/09/202613/08/2126&nbsp;00000.000000/0000-003237568ATA DE COLAÇÃO DE GRAU26/02/2026&nbsp;00000.000000/0000-003063897Declaração07/11/2025&nbsp;00000.000000/0000-003051077Declaração31/10/2025&nbsp;00000.000000/0000-002991755Declaração30/09/2025&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;14/08/202521/07/2125&nbsp;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n</form>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"hidden\" id=\"hdnInfraTipoPagina\" name=\"hdnInfraTipoPagina\" value=\"1\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > input:nth-child(1)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraBarraComandosSuperior\" class=\"infraBarraComandos\">\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(2)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraAreaPaginacaoSuperior\" class=\"infraAreaPaginacao\">\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(3)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraAreaTabela\" class=\"infraAreaTabela\">\n\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\tLista de Acessos Externos (11 registros): \n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  \n\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  Processo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tDocumento\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tTipo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tLiberação\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tValidade\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tAções\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t00000.000000/0000-003706299Declaração26/10/2026&nbsp;00000.000000/0000-003643231Declaração25/09/2026&nbsp;00000.000000/0000-00&nbsp;&nbsp;07/09/202614/08/2126&nbsp;00000.000000/0000-00&nbsp;&nbsp;06/09/202613/08/2126&nbsp;00000.000000/0000-003237568ATA DE COLAÇÃO DE GRAU26/02/2026&nbsp;00000.000000/0000-003063897Declaração07/11/2025&nbsp;00000.000000/0000-003051077Declaração31/10/2025&nbsp;00000.000000/0000-002991755Declaração30/09/2025&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;14/08/202521/07/2125&nbsp;\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4)"
+        },
+        {
+          "htmlCode": "<table id=\"tblDocumentos\" width=\"99%\" class=\"infraTable tabelaControleExterno\" summary=\"Lista de Acessos Externos\" align=\"center\">\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\tLista de Acessos Externos (11 registros): \n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  \n\n  \t\t\t\t\t \t\t\t\t\t\t\t\t\t\t  Processo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tDocumento\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tTipo\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tLiberação\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tValidade\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t\tAções\n  \t\t\t\t\t  \t\t\t\t\t\t\t\t\t00000.000000/0000-003706299Declaração26/10/2026&nbsp;00000.000000/0000-003643231Declaração25/09/2026&nbsp;00000.000000/0000-00&nbsp;&nbsp;07/09/202614/08/2126&nbsp;00000.000000/0000-00&nbsp;&nbsp;06/09/202613/08/2126&nbsp;00000.000000/0000-003237568ATA DE COLAÇÃO DE GRAU26/02/2026&nbsp;00000.000000/0000-003063897Declaração07/11/2025&nbsp;00000.000000/0000-003051077Declaração31/10/2025&nbsp;00000.000000/0000-002991755Declaração30/09/2025&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;22/09/202529/08/2125&nbsp;00000.000000/0000-00&nbsp;&nbsp;14/08/202521/07/2125&nbsp;</table>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1)"
+        },
+        {
+          "htmlCode": "<label id=\"lblInfraCheck\" for=\"lnkInfraCheck\" accesskey=\";\"></label>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(1) > label:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" id=\"lnkInfraCheck\" onclick=\"infraSelecaoMultipla('Infra');\" tabindex=\"1001\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(1) > a:nth-child(2)"
+        },
+        {
+          "htmlCode": "<img src=\"/infra_css/imagens/check.gif\" id=\"imgInfraCheck\" title=\"Selecionar Tudo\" alt=\"Selecionar Tudo\" class=\"infraImg\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(1) > a:nth-child(2) > img:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraID-355728\" name=\"ID-355728\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem0\" name=\"chkInfraItem0\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"355728\" title=\"355728\" tabindex=\"1002\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraID-349010\" name=\"ID-349010\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem1\" name=\"chkInfraItem1\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"349010\" title=\"349010\" tabindex=\"1004\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraID-341243\" name=\"ID-341243\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem2\" name=\"chkInfraItem2\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"341243\" title=\"341243\" tabindex=\"1006\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraID-341107\" name=\"ID-341107\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem3\" name=\"chkInfraItem3\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"341107\" title=\"341107\" tabindex=\"1007\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraID-298986\" name=\"ID-298986\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem4\" name=\"chkInfraItem4\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"298986\" title=\"298986\" tabindex=\"1008\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraID-278913\" name=\"ID-278913\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem5\" name=\"chkInfraItem5\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"278913\" title=\"278913\" tabindex=\"1010\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraID-277754\" name=\"ID-277754\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem6\" name=\"chkInfraItem6\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"277754\" title=\"277754\" tabindex=\"1012\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraID-271858\" name=\"ID-271858\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem7\" name=\"chkInfraItem7\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"271858\" title=\"271858\" tabindex=\"1014\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraID-267819\" name=\"ID-267819\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem8\" name=\"chkInfraItem8\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"267819\" title=\"267819\" tabindex=\"1016\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraID-267810\" name=\"ID-267810\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem9\" name=\"chkInfraItem9\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"267810\" title=\"267810\" tabindex=\"1017\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraID-256891\" name=\"ID-256891\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"checkbox\" id=\"chkInfraItem10\" name=\"chkInfraItem10\" onclick=\"infraSelecionarItens(this,'Infra');\" class=\"infraCheckbox\" value=\"256891\" title=\"256891\" tabindex=\"1018\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(1) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<input type=\"hidden\" id=\"hdnInfraNroItens\" name=\"hdnInfraNroItens\" value=\"11\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > input:nth-child(5)"
+        },
+        {
+          "htmlCode": "<input type=\"hidden\" id=\"hdnInfraItemId\" name=\"hdnInfraItemId\" value=\"\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > input:nth-child(6)"
+        },
+        {
+          "htmlCode": "<input type=\"hidden\" id=\"hdnInfraItens\" name=\"hdnInfraItens\" value=\"355728,349010,341243,341107,298986,278913,277754,271858,267819,267810,256891\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > input:nth-child(7)"
+        },
+        {
+          "htmlCode": "<input type=\"hidden\" id=\"hdnInfraItensHash\" name=\"hdnInfraItensHash\" value=\"d72b567a8289a5079abee049052e6863\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > input:nth-child(8)"
+        },
+        {
+          "htmlCode": "<input type=\"hidden\" id=\"hdnInfraItensSelecionados\" name=\"hdnInfraItensSelecionados\" value=\"\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > input:nth-child(9)"
+        },
+        {
+          "htmlCode": "<input type=\"hidden\" id=\"hdnInfraSelecoes\" name=\"hdnInfraSelecoes\" value=\"Infra\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > input:nth-child(10)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraAreaPaginacaoInferior\" class=\"infraAreaPaginacao\">\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(11)"
+        },
+        {
+          "htmlCode": "<input type=\"hidden\" id=\"hdnInfraPaginaAtual\" name=\"hdnInfraPaginaAtual\" value=\"0\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > input:nth-child(12)"
+        },
+        {
+          "htmlCode": "<input type=\"hidden\" id=\"hdnInfraHashCriterios\" name=\"hdnInfraHashCriterios\" value=\"7d0f545fdc50a9343819e41147976664\">",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > input:nth-child(13)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraAreaTelaE\" class=\"infraAreaTelaE\">\n\nControle de Acessos Externos\nAlterar Senha\n+Peticionamento\n\nProcesso Novo\nIntercorrente\n\n\nRecibos Eletrônicos de Protocolo\nIntimações Eletrônicas\nOrientações para Graduação\nPesquisa PÃºblica\n\n</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2)"
+        },
+        {
+          "htmlCode": "<ul id=\"main-menu\" class=\"sm sm-vertical sm-infra sm-infra-vertical\" data-smartmenus-id=\"1794685247698388\">\nControle de Acessos Externos\nAlterar Senha\n+Peticionamento\n\nProcesso Novo\nIntercorrente\n\n\nRecibos Eletrônicos de Protocolo\nIntimações Eletrônicas\nOrientações para Graduação\nPesquisa PÃºblica\n</ul>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1)"
+        },
+        {
+          "htmlCode": "<input type=\"hidden\" id=\"hdnInfraPrefixoCookie\" name=\"hdnInfraPrefixoCookie\" value=\"Unifesp_SEI_\">",
+          "pointer": "html > body:nth-child(2) > input:nth-child(2)"
+        },
+        {
+          "htmlCode": "<div id=\"infraDivImpressao\" class=\"infraImpressao\"></div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(3)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "4.1.2 2.4.4 2.4.9",
+    "Descricao": "Verifiquei que todos os links têm nome acessível.",
+    "Numero de ocorrencias": 27,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "The test target has an accessible name.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<a id=\"lnkSairSistema\" href=\"controlador_externo.php?acao=usuario_externo_sair&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\" title=\"Sair do Sistema\" tabindex=\"53\"></a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "Sair do Sistema"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "00000.000000/0000-00"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1003\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3706299</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "3706299"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "00000.000000/0000-00"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1005\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3643231</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "3643231"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "00000.000000/0000-00"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "00000.000000/0000-00"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);alert('Sem acesso à íntegra do processo.');\" alt=\"COLAÇÃO DE GRAU ORDINÁRIA\" title=\"COLAÇÃO DE GRAU ORDINÁRIA\" class=\"ancoraPadraoPreta\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "00000.000000/0000-00"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1009\" class=\"ancoraPadraoAzul\" alt=\"ATA DE COLAÇÃO DE GRAU\" title=\"ATA DE COLAÇÃO DE GRAU\">3237568</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "3237568"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "00000.000000/0000-00"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1011\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3063897</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "3063897"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" title=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "00000.000000/0000-00"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1013\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3051077</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "3051077"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "00000.000000/0000-00"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1015\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">2991755</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "2991755"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "00000.000000/0000-00"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "00000.000000/0000-00"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" title=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "00000.000000/0000-00"
+        },
+        {
+          "htmlCode": "<a href=\"controlador_externo.php?acao=usuario_externo_controle_acessos&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Controle de Acessos Externos</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(1) > a:nth-child(1)",
+          "accessibleName": "Controle de Acessos Externos"
+        },
+        {
+          "htmlCode": "<a href=\"controlador_externo.php?acao=usuario_externo_alterar_senha&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Alterar Senha</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "Alterar Senha"
+        },
+        {
+          "htmlCode": "<a href=\"#\" class=\"has-submenu\">+Peticionamento</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1)",
+          "accessibleName": "+Peticionamento"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_usu_ext_iniciar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Processo Novo</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > ul:nth-child(2) > li:nth-child(1) > a:nth-child(1)",
+          "accessibleName": "Processo Novo"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_intercorrente_usu_ext_cadastrar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Intercorrente</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > ul:nth-child(2) > li:nth-child(2) > a:nth-child(1)",
+          "accessibleName": "Intercorrente"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_usu_ext_recibo_listar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Recibos Eletrônicos de Protocolo</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(4) > a:nth-child(1)",
+          "accessibleName": "Recibos Eletrônicos de Protocolo"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_intimacao_usu_ext_listar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Intimações Eletrônicas</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(5) > a:nth-child(1)",
+          "accessibleName": "Intimações Eletrônicas"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_pagina_conteudo_externo&amp;id_md_pet_usu_externo_menu=1&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Orientações para Graduação</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(6) > a:nth-child(1)",
+          "accessibleName": "Orientações para Graduação"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&amp;acao_origem_externa=protocolo_pesquisar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\" target=\"_blank\">Pesquisa PÃºblica</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(7) > a:nth-child(1)",
+          "accessibleName": "Pesquisa PÃºblica"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "A",
+    "Criterio": "1.3.1",
+    "Descricao": "Observei que todos os cabeçalhos das tabelas têm células de dados correspondentes",
+    "Numero de ocorrencias": 6,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "The column header element has at least one assigned cell.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"20%\">Processo</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(2)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"20%\">Documento</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(3)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\">Tipo</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(4)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"15%\">Liberação</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(5)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"15%\">Validade</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(6)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"10%\">Ações</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(7)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Aviso",
+    "Nivel de Conformidade": "AAA",
+    "Criterio": "1.4.6",
+    "Descricao": "Verifiquei que todas as combinações de cor têm uma relação de contraste superior ao sugerido pelas WCAG, ou seja 4,5 para 1 para texto com letra grande e 7 para 1 para texto com letra normal.",
+    "Numero de ocorrencias": 60,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "Element has contrast ratio higher than minimum.",
+      "elementosHtml": [
+        {
+          "htmlCode": "<label>UNIVERSIDADE FEDERAL DE SÃO PAULO</label>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(1) > label:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a id=\"lnkInfraMenuSistema\" target=\"_self\" onclick=\"infraMenuSistemaEsquema();\" title=\"Ocultar Menu do Sistema\" tabindex=\"51\" style=\"font-size:1.3em;padding-right:.4em;\">Menu</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<span class=\"infraTituloLogoSistema\">PRODUÇÃO</span>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(2) > div:nth-child(2) > span:nth-child(2)"
+        },
+        {
+          "htmlCode": "<div id=\"divInfraBarraLocalizacao\" class=\"infraBarraLocalizacao\">Controle de Acessos Externos</div>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > div:nth-child(1)"
+        },
+        {
+          "htmlCode": "<caption class=\"infraCaption\">Lista de Acessos Externos (11 registros):</caption>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > caption:nth-child(1)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"20%\">Processo</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(2)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"20%\">Documento</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(3)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\">Tipo</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(4)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"15%\">Liberação</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(5)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"15%\">Validade</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(6)"
+        },
+        {
+          "htmlCode": "<th class=\"tituloControleExterno\" width=\"10%\">Ações</th>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(1) > th:nth-child(7)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1003\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3706299</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">26/10/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(2) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1005\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3643231</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">25/09/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(3) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">07/09/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">14/08/2126</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(4) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">06/09/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">13/08/2126</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(5) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);alert('Sem acesso à íntegra do processo.');\" alt=\"COLAÇÃO DE GRAU ORDINÁRIA\" title=\"COLAÇÃO DE GRAU ORDINÁRIA\" class=\"ancoraPadraoPreta\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1009\" class=\"ancoraPadraoAzul\" alt=\"ATA DE COLAÇÃO DE GRAU\" title=\"ATA DE COLAÇÃO DE GRAU\">3237568</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">ATA DE COLAÇÃO DE GRAU</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">26/02/2026</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(6) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1011\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3063897</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">07/11/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(7) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" title=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1013\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">3051077</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">31/10/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(8) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);infraAbrirJanela('controlador_externo.php?acao=usuario_externo_documento_assinar&amp;id_acesso_externo=0&amp;id_documento=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000','navegacao',900,650,'location=0,status=1,resizable=1,scrollbars=1',true);\" href=\"#\" tabindex=\"1015\" class=\"ancoraPadraoAzul\" alt=\"Declaração\" title=\"Declaração\">2991755</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">Declaração</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(4)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">30/09/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(9) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">22/09/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">29/08/2125</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(10) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" title=\"GRADUAÇÃO:: ABERTURA DE PROCESSO ACADÊMICO\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">22/09/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">29/08/2125</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(11) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"javascript:void(0);\" onclick=\"infraLimparFormatarTrAcessada(this.parentNode.parentNode);window.open('processo_acesso_externo_consulta.php?id_acesso_externo=0&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000');\" alt=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" title=\"GRADUAÇÃO:: CERTIFICAÇÃO CURSO SEQUENCIAL\" class=\"ancoraPadraoAzul\">00000.000000/0000-00</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">14/08/2025</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(5)"
+        },
+        {
+          "htmlCode": "<td align=\"center\">21/07/2125</td>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1) > form:nth-child(2) > div:nth-child(4) > table:nth-child(1) > tbody:nth-child(2) > tr:nth-child(12) > td:nth-child(6)"
+        },
+        {
+          "htmlCode": "<a href=\"controlador_externo.php?acao=usuario_externo_controle_acessos&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Controle de Acessos Externos</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"controlador_externo.php?acao=usuario_externo_alterar_senha&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Alterar Senha</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"#\" class=\"has-submenu\">+Peticionamento</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<span class=\"sub-arrow\">+</span>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > a:nth-child(1) > span:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_usu_ext_iniciar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Processo Novo</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > ul:nth-child(2) > li:nth-child(1) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_intercorrente_usu_ext_cadastrar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Intercorrente</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > ul:nth-child(2) > li:nth-child(2) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_usu_ext_recibo_listar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Recibos Eletrônicos de Protocolo</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(4) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_intimacao_usu_ext_listar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Intimações Eletrônicas</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(5) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/controlador_externo.php?acao=md_pet_pagina_conteudo_externo&amp;id_md_pet_usu_externo_menu=1&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\">Orientações para Graduação</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(6) > a:nth-child(1)"
+        },
+        {
+          "htmlCode": "<a href=\"https://sei.unifesp.br/sei/modulos/pesquisa/md_pesq_processo_pesquisar.php?acao_externa=protocolo_pesquisar&amp;acao_origem_externa=protocolo_pesquisar&amp;id_orgao_acesso_externo=0&amp;infra_hash=0000000000000000000000000000000\" target=\"_blank\">Pesquisa PÃºblica</a>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(7) > a:nth-child(1)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "AA",
+    "Criterio": "1.3.1",
+    "Descricao": "Verifiquei que todos os elementos li estão contidos dentro de uma lista.",
+    "Numero de ocorrencias": 9,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "Listitem is used semantically",
+      "elementosHtml": [
+        {
+          "htmlCode": "<li>Controle de Acessos Externos</li>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(1)"
+        },
+        {
+          "htmlCode": "<li>Alterar Senha</li>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(2)"
+        },
+        {
+          "htmlCode": "<li>+Peticionamento\n\nProcesso Novo\nIntercorrente\n\n</li>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3)"
+        },
+        {
+          "htmlCode": "<li>Processo Novo</li>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > ul:nth-child(2) > li:nth-child(1)"
+        },
+        {
+          "htmlCode": "<li>Intercorrente</li>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > ul:nth-child(2) > li:nth-child(2)"
+        },
+        {
+          "htmlCode": "<li>Recibos Eletrônicos de Protocolo</li>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(4)"
+        },
+        {
+          "htmlCode": "<li>Intimações Eletrônicas</li>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(5)"
+        },
+        {
+          "htmlCode": "<li>Orientações para Graduação</li>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(6)"
+        },
+        {
+          "htmlCode": "<li>Pesquisa PÃºblica</li>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(7)"
+        }
+      ]
+    }
+  },
+  {
+    "URI": "",
+    "Data": "14/11/2026 16:48",
+    "Tipo de erro": "Sucesso",
+    "Nivel de Conformidade": "AA",
+    "Criterio": "1.3.1",
+    "Descricao": "Verifiquei que todas as listas só contêm itens de lista.",
+    "Numero de ocorrencias": 2,
+    "Valor": "",
+    "Pontuação": "7,8",
+    "Elementos": {
+      "descricao": "List is used correctly",
+      "elementosHtml": [
+        {
+          "htmlCode": "<ul id=\"main-menu\" class=\"sm sm-vertical sm-infra sm-infra-vertical\" data-smartmenus-id=\"1794685247698388\">\nControle de Acessos Externos\nAlterar Senha\n+Peticionamento\n\nProcesso Novo\nIntercorrente\n\n\nRecibos Eletrônicos de Protocolo\nIntimações Eletrônicas\nOrientações para Graduação\nPesquisa PÃºblica\n</ul>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1)"
+        },
+        {
+          "htmlCode": "<ul>\nProcesso Novo\nIntercorrente\n</ul>",
+          "pointer": "html > body:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > ul:nth-child(1) > li:nth-child(3) > ul:nth-child(2)"
+        }
+      ]
+    }
+  }
+]

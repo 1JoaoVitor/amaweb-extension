@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Avaliador AMAWeb - Extensão",
-  "version": "1.0",
+  "version": "2.0",
   "description": "Avaliação visual de acessibilidade web baseada nas normas WCAG e NBR 17225.",
   "permissions": [
     "activeTab",
@@ -10,6 +10,7 @@
     "storage"
   ],
   "host_permissions": [
+    "https://ases.unifesp.br/*",
     "https://amaweb.unifesp.br/*"
   ],
   "background": {
@@ -18,9 +19,6 @@
   },
   "action": {
     "default_title": "Abrir Avaliador AMAWeb"
-  },
-  "side_panel": {
-    "default_path": "sidepanel/popup.html"
   },
   "web_accessible_resources": [
     {

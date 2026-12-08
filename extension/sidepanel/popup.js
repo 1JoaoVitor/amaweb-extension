@@ -24,6 +24,19 @@ const avisoPrivacidade = document.querySelector('.privacy-notice');
 const fecharAvisoPrivacidade = document.getElementById('fechar-aviso-privacidade');
 const CHAVE_AVISO_PRIVACIDADE = 'amaweb-privacy-notice-dismissed';
 
+/**
+ * Formata a nota de conformidade para exibição no padrão pt-BR (vírgula
+ * como separador decimal), alinhando a apresentação da extensão à do
+ * portal AMAWeb. Mantém intacto o valor original usado em dados/cache;
+ * a conversão vale apenas para a exibição. Valores não numéricos (ex.:
+ * o placeholder "--") são retornados sem alteração.
+ */
+function formatarNotaPtBr(valor) {
+  if (valor === null || valor === undefined) return valor;
+  const texto = String(valor);
+  return /\d/.test(texto) ? texto.replace('.', ',') : texto;
+}
+
 function registrarFalhaDeMensagem(contexto, error) {
   const mensagem = error?.message || String(error);
   const log = mensagem.includes('Receiving end does not exist') ? console.debug : console.warn;
@@ -92,6 +105,47 @@ function limparListaOrdemFoco() {
   lista.hidden = true;
 }
 
+let indiceFocoAtivo = -1;
+let tabIdFocoAtivo = null;
+
+function destacarItemFocado(index) {
+  const lista = document.getElementById('focus-order-list');
+  lista.querySelectorAll('.focus-order-item.focado').forEach(item => {
+    item.classList.remove('focado');
+    item.removeAttribute('aria-current');
+  });
+
+  const item = lista.querySelector(`.focus-order-item[data-index="${index}"]`);
+  if (item) {
+    item.classList.add('focado');
+    item.setAttribute('aria-current', 'true');
+    item.scrollIntoView({ block: 'nearest' });
+  }
+  indiceFocoAtivo = index;
+}
+
+// Enquanto a Ordem de Foco está ativa e um item foi selecionado, o Tag/Shift+Tab
+// no painel navega pelos elementos da PÁGINA (não pelos botões do painel),
+// replicando a navegação por teclado real do site.
+document.addEventListener('keydown', async event => {
+  if (event.key !== 'Tab') return;
+
+  const viewFocoAtiva = document.getElementById('view-foco')?.classList.contains('active');
+  const botaoAtivo = document.getElementById('btn-alternar-ordem-foco')?.dataset.ativo === 'true';
+  if (!viewFocoAtiva || !botaoAtivo || indiceFocoAtivo < 0 || tabIdFocoAtivo == null) return;
+
+  event.preventDefault();
+  const direction = event.shiftKey ? 'prev' : 'next';
+  try {
+    const resposta = await chrome.tabs.sendMessage(tabIdFocoAtivo, { action: 'FOCUS_ORDER_STEP', direction });
+    if (resposta?.status === 'ok' && typeof resposta.index === 'number') {
+      destacarItemFocado(resposta.index);
+    }
+  } catch (error) {
+    registrarFalhaDeMensagem('navegação por Tab na ordem de foco', error);
+  }
+});
+
 function renderizarListaOrdemFoco(count, tabId) {
   const lista = document.getElementById('focus-order-list');
   lista.replaceChildren();
@@ -101,11 +155,17 @@ function renderizarListaOrdemFoco(count, tabId) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'focus-order-item';
+    button.dataset.index = String(index);
     button.textContent = String(index + 1);
     button.title = `Focar no elemento ${index + 1}`;
     button.addEventListener('click', async () => {
       try {
+        tabIdFocoAtivo = tabId;
         await chrome.tabs.sendMessage(tabId, { action: 'FOCUS_ORDER_ITEM', index });
+        destacarItemFocado(index);
+        // Libera o foco do botão do painel para que o teclado passe a navegar
+        // a partir do elemento focado na página (Tab segue para o próximo item).
+        button.blur();
       } catch (error) {
         registrarFalhaDeMensagem('foco pela lista de ordem', error);
       }
@@ -164,7 +224,7 @@ document.getElementById('btn-analisar').addEventListener('click', async () => {
     const dicionarioAMA = await responseTraducoes.json();
 
     const response = await new Promise((resolve) => {
-      chrome.runtime.sendMessage({ action: "EVALUATE_API", sanitizar: true }, resolve);
+      chrome.runtime.sendMessage({ action: "EVALUATE_API" }, resolve);
     });
 
     if (!response || !response.sucesso) {
@@ -179,7 +239,12 @@ document.getElementById('btn-analisar').addEventListener('click', async () => {
     }
 
     const scoreGeral = String(validacao.data.score) || "0.0";
-    const dadosAvaliacao = adaptarJsonAmaWeb(validacao.data.nodes, scoreGeral, dicionarioAMA);
+    const dadosAvaliacao = adaptarJsonAmaWeb(
+      validacao.data.nodes,
+      scoreGeral,
+      dicionarioAMA,
+      validacao.data.tot?.results
+    );
 
     const abaAtual = await chrome.tabs.get(tab.id).catch(() => null);
     if (!abaAtual || abaAtual.url !== tab.url) return;
@@ -198,7 +263,7 @@ document.getElementById('btn-analisar').addEventListener('click', async () => {
 
     atualizarListaDeResultados(dadosAvaliacao, tab);
 
-    document.getElementById('score-value').innerText = notaGeral;
+    document.getElementById('score-value').innerText = formatarNotaPtBr(notaGeral);
     const modoAtual = document.getElementById('toggle-contagem')?.checked ? 'elementos' : 'regras';
     atualizarEstatisticas(dadosAvaliacao, modoAtual);
 
@@ -264,8 +329,15 @@ document.getElementById('btn-alternar-ordem-foco').addEventListener('click', asy
     button.dataset.ativo = String(ativar);
     button.textContent = ativar ? 'Desativar Ordem de Foco' : 'Ativar Ordem de Foco';
     status.textContent = ativar ? `${response?.count || 0} elementos focáveis identificados.` : 'Modo desativado.';
-    if (ativar) renderizarListaOrdemFoco(response?.count || 0, tab.id);
-    else limparListaOrdemFoco();
+    if (ativar) {
+      tabIdFocoAtivo = tab.id;
+      indiceFocoAtivo = -1;
+      renderizarListaOrdemFoco(response?.count || 0, tab.id);
+    } else {
+      tabIdFocoAtivo = null;
+      indiceFocoAtivo = -1;
+      limparListaOrdemFoco();
+    }
   } catch (error) {
     registrarFalhaDeMensagem('ordem de foco', error);
     status.textContent = 'Não foi possível comunicar com a página atual.';
@@ -300,7 +372,7 @@ function restaurarDoCache(tabId, tab) {
 
   document.getElementById('error-panel').style.display = "none";
   document.getElementById('loading-panel').style.display = "none";
-  document.getElementById('score-value').innerText = cache.scoreGeral;
+  document.getElementById('score-value').innerText = formatarNotaPtBr(cache.scoreGeral);
   
   const modoAtual = document.getElementById('toggle-contagem')?.checked ? 'elementos' : 'regras';
   atualizarEstatisticas(cache.dados, modoAtual);
@@ -376,6 +448,11 @@ document.getElementById('btn-baixar-json').addEventListener('click', async () =>
 });
 
 chrome.runtime.onMessage.addListener((message) => {
+  if (message.action === 'FOCUS_ORDER_FOCUSED' && typeof message.index === 'number') {
+    destacarItemFocado(message.index);
+    return;
+  }
+
   if (message.action === 'SCROLL_TO_ERROR' && message.titulo) {
     
     document.querySelectorAll('.tab-content, .tab-btn').forEach(el => el.classList.remove('active'));
@@ -449,4 +526,33 @@ document.getElementById('toggle-contagem')?.addEventListener('change', async (e)
 
 document.getElementById('btn-amaweb')?.addEventListener('click', () => {
   chrome.tabs.create({ url: 'https://amaweb.unifesp.br/' }); 
+});
+
+// ---------------------------------------------------------------------------
+// Limpeza ao fechar o painel: desfaz todas as alterações no site.
+// O painel abre uma porta persistente; quando ele fecha, o service worker
+// detecta a desconexão e limpa overlays e marcadores de foco da aba.
+// ---------------------------------------------------------------------------
+// Cria a porta imediatamente (síncrono) para não perder a conexão caso o
+// painel feche muito cedo; só então informa a aba atual ao service worker.
+const portaPainel = chrome.runtime.connect({ name: 'amaweb-painel' });
+
+function vincularPortaAAbaAtiva() {
+  chrome.tabs.query({ active: true, currentWindow: true })
+    .then(([tab]) => {
+      if (tab?.id != null) {
+        try { portaPainel.postMessage({ action: 'PANEL_BOUND', tabId: tab.id }); } catch {}
+      }
+    })
+    .catch(error => registrarFalhaDeMensagem('registro da porta de limpeza do painel', error));
+}
+
+vincularPortaAAbaAtiva();
+
+// Mantém o service worker informado da aba ativa enquanto o painel está aberto.
+// A limpeza ao fechar é feita pelo service worker via onDisconnect desta porta,
+// que é a via confiável (o documento do painel é destruído antes de callbacks
+// assíncronos no pagehide conseguirem completar).
+chrome.tabs.onActivated.addListener(({ tabId }) => {
+  try { portaPainel.postMessage({ action: 'PANEL_BOUND', tabId }); } catch {}
 });
